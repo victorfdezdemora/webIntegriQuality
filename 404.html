@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <script>
+    // GitHub Pages sirve esta página en cualquier ruta inexistente.
+    // Fijamos la base para que las rutas relativas funcionen aunque la URL tenga varios niveles.
+    (function () {
+      if (!/^https?:$/.test(location.protocol)) return;
+      var parts = location.pathname.split("/");
+      var root = /\.github\.io$/.test(location.hostname) && parts.length > 2 ? "/" + parts[1] + "/" : "/";
+      var base = document.createElement("base");
+      base.href = root;
+      document.head.appendChild(base);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada · IntegriQuality</title>
+  <meta name="description" content="La página que buscas no existe.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IntegriQuality">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Página no encontrada · IntegriQuality">
+  <meta property="og:description" content="La página que buscas no existe.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="IntegriQuality, ir al inicio"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" style="fill:var(--accent)"/><circle cx="15" cy="15" r="7.6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M20.4 20.4 24.6 24.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="m11.9 15.1 2.2 2.2 3.9-4.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IntegriQuality</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span class="icon-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="icon-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="modulos.html">Módulos</a></li>
+          <li><a href="personalizacion.html">A medida</a></li>
+          <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="contacto.html">Solicitar información</a>
+          <a class="btn btn-primary" href="demo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg>Probar la demo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="not-found">
+      <div class="container container-narrow">
+        <p class="code" aria-hidden="true">404</p>
+        <h1>Esta página no existe</h1>
+        <p class="lead">Puede que el enlace esté mal escrito o que la página se haya movido.</p>
+        <div class="btn-row center">
+          <a class="btn btn-primary" href="index.html">Volver al inicio</a>
+          <a class="btn btn-secondary" href="modulos.html">Ver los módulos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" style="fill:var(--accent)"/><circle cx="15" cy="15" r="7.6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M20.4 20.4 24.6 24.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="m11.9 15.1 2.2 2.2 3.9-4.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IntegriQuality</span></a>
+          <p>Aplicación de gestión modular para empresas: activa solo los módulos que necesitas y pide a medida lo que te falte.</p>
+        </div>
+        <nav aria-label="Producto">
+          <h2>Producto</h2>
+          <ul>
+            <li><a href="modulos.html">Módulos</a></li>
+            <li><a href="personalizacion.html">A medida</a></li>
+            <li><a href="como-funciona.html">Cómo funciona</a></li>
+            <li><a href="demo.html">Demo</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Contacto">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="contacto.html">Solicitar información</a></li>
+            <li><a href="demo.html#credenciales">Acceso a la demo</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="aviso-legal.html">Aviso legal</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><a href="condiciones.html">Condiciones de contratación</a></li>
+            <li><a href="encargado-tratamiento.html">Encargado del tratamiento</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> IntegriQuality. Todos los derechos reservados.</p>
+        <p>Este sitio no utiliza cookies.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

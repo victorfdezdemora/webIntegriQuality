@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicita información · IntegriQuality</title>
+  <meta name="description" content="Cuéntanos qué necesita tu empresa y te explicamos cómo encaja IntegriQuality, te enseñamos la aplicación o te preparamos un presupuesto personalizado.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IntegriQuality">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Solicita información · IntegriQuality">
+  <meta property="og:description" content="Cuéntanos qué necesita tu empresa y te explicamos cómo encaja IntegriQuality, te enseñamos la aplicación o te preparamos un presupuesto personalizado.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="IntegriQuality, ir al inicio"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" style="fill:var(--accent)"/><circle cx="15" cy="15" r="7.6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M20.4 20.4 24.6 24.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="m11.9 15.1 2.2 2.2 3.9-4.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IntegriQuality</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span class="icon-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="icon-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="modulos.html">Módulos</a></li>
+          <li><a href="personalizacion.html">A medida</a></li>
+          <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="contacto.html">Solicitar información</a>
+          <a class="btn btn-primary" href="demo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg>Probar la demo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Contacto</span>
+        <h1 id="page-title">Solicita más información</h1>
+        <p class="lead">Cuéntanos qué necesita tu empresa. Te responderemos para explicarte cómo encaja IntegriQuality, enseñarte la aplicación o prepararte un presupuesto personalizado.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px" aria-label="Formulario de contacto">
+      <div class="container contact-layout">
+        <div class="form-card">
+          <!-- Este aviso solo aparece mientras FORMSPREE_ENDPOINT (main.js) conserve el valor de ejemplo. -->
+          <div class="notice" id="form-config-warning" hidden style="margin-bottom:24px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 4.2 2.6 17.6a2 2 0 0 0 1.7 2.9h15.4a2 2 0 0 0 1.7-2.9L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></svg><p><strong>Formulario pendiente de configurar</strong>Los envíos no funcionarán hasta definir el endpoint de Formspree. Mientras tanto, puedes escribirnos por email.</p></div>
+          <noscript><div class="notice" style="margin-bottom:24px"><p><strong>JavaScript desactivado</strong>Para enviar el formulario necesitas JavaScript. También puedes escribirnos por email.</p></div></noscript>
+
+          <form id="contact-form" novalidate>
+            <p class="small muted" style="margin-top:0">Los campos marcados con * son obligatorios.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="nombre-error">
+                <p class="field-error" id="nombre-error"></p>
+              </div>
+              <div class="field">
+                <label for="empresa">Empresa *</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization" required aria-describedby="empresa-error">
+                <p class="field-error" id="empresa-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+                <p class="field-error" id="email-error"></p>
+              </div>
+              <div class="field">
+                <label for="telefono">Teléfono <span class="opt">(opcional)</span></label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" aria-describedby="telefono-error">
+                <p class="field-error" id="telefono-error"></p>
+              </div>
+              <div class="field full">
+                <label for="sector">Sector *</label>
+                <select id="sector" name="sector" required aria-describedby="sector-error">
+                  <option value="">Selecciona un sector</option>
+                  <option>Industria y fabricación</option>
+                  <option>Construcción</option>
+                  <option>Servicios profesionales</option>
+                  <option>Comercio y distribución</option>
+                  <option>Logística y transporte</option>
+                  <option>Hostelería y turismo</option>
+                  <option>Agroalimentario</option>
+                  <option>Sanidad y servicios sociales</option>
+                  <option>Educación y formación</option>
+                  <option>Administración y entidades</option>
+                  <option>Otro</option>
+                </select>
+                <p class="field-error" id="sector-error"></p>
+              </div>
+              <fieldset class="field full">
+                <legend>Módulos de interés <span class="opt">(opcional)</span></legend>
+                <div class="checks">
+                  <label class="check"><input type="checkbox" name="modulos" value="Fichaje y control horario">Fichaje y control horario</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Ausencias y vacaciones">Ausencias y vacaciones</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="No conformidades">No conformidades</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Reclamaciones">Reclamaciones</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Proveedores">Proveedores</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Mantenimiento">Mantenimiento</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Maquinaria">Maquinaria</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Incidencias">Incidencias</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Auditorías">Auditorías</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Inventario">Inventario</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Gestión documental">Gestión documental</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Usuarios y roles">Usuarios y roles</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Notificaciones">Notificaciones</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Registro de actividad">Registro de actividad</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Gráficos y cuadros de mando">Gráficos y cuadros de mando</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="Facturación">Facturación</label>
+                  <label class="check"><input type="checkbox" name="modulos" value="A medida">A medida</label>
+                </div>
+              </fieldset>
+              <div class="field full">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="mensaje-help mensaje-error"></textarea>
+                <p class="small muted" id="mensaje-help" style="margin:0">Por ejemplo: cuántas personas sois, qué queréis resolver y si trabajáis con alguna norma ISO.</p>
+                <p class="field-error" id="mensaje-error"></p>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="_gotcha">No rellenes este campo</label>
+                <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="field full">
+                <label class="check plain" for="privacidad"><input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="privacidad-error"><span>He leído y acepto la <a href="privacidad.html">política de privacidad</a>. *</span></label>
+                <p class="field-error" id="privacidad-error"></p>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">Enviar solicitud</button>
+            </div>
+            <div class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+          </form>
+
+          <div class="form-legal">
+            <p><strong>Información básica sobre protección de datos.</strong> Responsable: <span class="completar">[COMPLETAR: nombre y apellidos]</span>. Finalidad: atender tu solicitud de información. Legitimación: tu consentimiento y, en su caso, la aplicación de medidas precontractuales. Destinatarios: Formspree, Inc., como encargado del tratamiento para la recepción del formulario (con posible transferencia internacional). Derechos: acceso, rectificación, supresión y demás derechos, como se explica en la <a href="privacidad.html">política de privacidad</a>.</p>
+          </div>
+        </div>
+
+        <aside aria-label="Otras formas de contacto">
+          <div class="aside-card">
+            <h2>¿Prefieres el email?</h2>
+            <p>Escríbenos directamente a:</p>
+            <!-- Cambia el href por mailto:tu@email cuando tengas el email de contacto. -->
+            <p><a class="completar" href="mailto:">[COMPLETAR: email de contacto]</a></p>
+          </div>
+          <div class="aside-card">
+            <h2>Prueba antes de hablar</h2>
+            <p>Entra en la demo y recorre la aplicación como administrador o como empleado.</p>
+            <a class="btn btn-primary" href="demo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg>Probar la demo</a>
+          </div>
+          <div class="aside-card">
+            <h2>Qué pasa después</h2>
+            <ol class="small" style="padding-left:1.2em;margin:0;color:var(--text-2)">
+              <li>Te respondemos para entender tu caso.</li>
+              <li>Te enseñamos la aplicación con los módulos que te interesan.</li>
+              <li>Te enviamos un presupuesto personalizado, sin compromiso.</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" style="fill:var(--accent)"/><circle cx="15" cy="15" r="7.6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M20.4 20.4 24.6 24.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="m11.9 15.1 2.2 2.2 3.9-4.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IntegriQuality</span></a>
+          <p>Aplicación de gestión modular para empresas: activa solo los módulos que necesitas y pide a medida lo que te falte.</p>
+        </div>
+        <nav aria-label="Producto">
+          <h2>Producto</h2>
+          <ul>
+            <li><a href="modulos.html">Módulos</a></li>
+            <li><a href="personalizacion.html">A medida</a></li>
+            <li><a href="como-funciona.html">Cómo funciona</a></li>
+            <li><a href="demo.html">Demo</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Contacto">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="contacto.html">Solicitar información</a></li>
+            <li><a href="demo.html#credenciales">Acceso a la demo</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="aviso-legal.html">Aviso legal</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><a href="condiciones.html">Condiciones de contratación</a></li>
+            <li><a href="encargado-tratamiento.html">Encargado del tratamiento</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> IntegriQuality. Todos los derechos reservados.</p>
+        <p>Este sitio no utiliza cookies.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
