@@ -11,7 +11,7 @@
 // Solo se usa en demo.html: en el botón "Abrir la demo en pantalla completa"
 // (atributo data-demo-fullscreen) y en el src del iframe. El resto de botones
 // "Probar la demo" del sitio enlazan a demo.html para que se vean antes los usuarios de prueba.
-const DEMO_URL = "https://integriqualityfrontgancedo.vercel.app/";
+const DEMO_URL = "https://google.com";
 
 // Endpoint de Formspree para el formulario de contacto.
 // ⚠️ CAMBIA "TU_ID_AQUI" por el identificador de tu formulario en https://formspree.io
@@ -64,14 +64,21 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
     });
 
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      if (
+        e.key === "Escape" &&
+        toggle.getAttribute("aria-expanded") === "true"
+      ) {
         setOpen(false);
         toggle.focus();
       }
     });
 
     document.addEventListener("click", function (e) {
-      if (toggle.getAttribute("aria-expanded") === "true" && !nav.contains(e.target) && !toggle.contains(e.target)) {
+      if (
+        toggle.getAttribute("aria-expanded") === "true" &&
+        !nav.contains(e.target) &&
+        !toggle.contains(e.target)
+      ) {
         setOpen(false);
       }
     });
@@ -83,20 +90,29 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
   }
 
   /* ---------- Animaciones de aparición ---------- */
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
   const revealEls = document.querySelectorAll(".reveal");
   if (reduceMotion || !("IntersectionObserver" in window)) {
-    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+    revealEls.forEach(function (el) {
+      el.classList.add("is-visible");
+    });
   } else {
-    const io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    revealEls.forEach(function (el) { io.observe(el); });
+    const io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+    );
+    revealEls.forEach(function (el) {
+      io.observe(el);
+    });
   }
 
   /* ---------- Botones de pantalla completa (solo demo.html) ---------- */
@@ -116,11 +132,17 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
   });
 
   document.querySelectorAll("[data-demo-url-text]").forEach(function (el) {
-    el.textContent = DEMO_CONFIGURED ? DEMO_URL.replace(/^https?:\/\//, "").replace(/\/$/, "") : "demo de IntegriQuality";
+    el.textContent = DEMO_CONFIGURED
+      ? DEMO_URL.replace(/^https?:\/\//, "").replace(/\/$/, "")
+      : "demo de IntegriQuality";
   });
 
   if (!DEMO_CONFIGURED) {
-    document.querySelectorAll("[data-demo-unconfigured]").forEach(function (el) { el.hidden = false; });
+    document
+      .querySelectorAll("[data-demo-unconfigured]")
+      .forEach(function (el) {
+        el.hidden = false;
+      });
   }
 
   /* ---------- iframe de la demo (demo.html) ---------- */
@@ -162,7 +184,8 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
 
     // En móvil no se carga el iframe (la sección está oculta por CSS).
     startFrame();
-    if (desktopDemo.addEventListener) desktopDemo.addEventListener("change", startFrame);
+    if (desktopDemo.addEventListener)
+      desktopDemo.addEventListener("change", startFrame);
   }
 
   /* ---------- Formulario de contacto ---------- */
@@ -184,27 +207,47 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
     };
 
     const setError = function (field, message) {
-      const error = document.getElementById(field.id + "-error") ||
-        (field.closest(".field") && field.closest(".field").querySelector(".field-error"));
+      const error =
+        document.getElementById(field.id + "-error") ||
+        (field.closest(".field") &&
+          field.closest(".field").querySelector(".field-error"));
       if (message) field.setAttribute("aria-invalid", "true");
       else field.removeAttribute("aria-invalid");
       if (error) error.textContent = message || "";
     };
 
     const validators = {
-      nombre: function (v) { return v.trim().length >= 2 ? "" : "Indica tu nombre."; },
-      empresa: function (v) { return v.trim().length >= 2 ? "" : "Indica el nombre de tu empresa."; },
+      nombre: function (v) {
+        return v.trim().length >= 2 ? "" : "Indica tu nombre.";
+      },
+      empresa: function (v) {
+        return v.trim().length >= 2 ? "" : "Indica el nombre de tu empresa.";
+      },
       email: function (v) {
         if (!v.trim()) return "Indica tu email.";
-        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Revisa el formato del email (ejemplo: nombre@empresa.es).";
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())
+          ? ""
+          : "Revisa el formato del email (ejemplo: nombre@empresa.es).";
       },
       telefono: function (v) {
         if (!v.trim()) return "";
-        return /^[+()\d\s.-]{6,20}$/.test(v.trim()) ? "" : "Revisa el número de teléfono.";
+        return /^[+()\d\s.-]{6,20}$/.test(v.trim())
+          ? ""
+          : "Revisa el número de teléfono.";
       },
-      sector: function (v) { return v ? "" : "Selecciona un sector."; },
-      mensaje: function (v) { return v.trim().length >= 10 ? "" : "Cuéntanos un poco más (mínimo 10 caracteres)."; },
-      privacidad: function (_v, el) { return el.checked ? "" : "Debes aceptar la política de privacidad para enviar el formulario."; }
+      sector: function (v) {
+        return v ? "" : "Selecciona un sector.";
+      },
+      mensaje: function (v) {
+        return v.trim().length >= 10
+          ? ""
+          : "Cuéntanos un poco más (mínimo 10 caracteres).";
+      },
+      privacidad: function (_v, el) {
+        return el.checked
+          ? ""
+          : "Debes aceptar la política de privacidad para enviar el formulario.";
+      },
     };
 
     const validateField = function (el) {
@@ -218,9 +261,15 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
     Object.keys(validators).forEach(function (name) {
       const el = form.elements[name];
       if (!el) return;
-      el.addEventListener("blur", function () { if (el.value || el.type === "checkbox") validateField(el); });
-      el.addEventListener("input", function () { if (el.getAttribute("aria-invalid") === "true") validateField(el); });
-      el.addEventListener("change", function () { if (el.getAttribute("aria-invalid") === "true") validateField(el); });
+      el.addEventListener("blur", function () {
+        if (el.value || el.type === "checkbox") validateField(el);
+      });
+      el.addEventListener("input", function () {
+        if (el.getAttribute("aria-invalid") === "true") validateField(el);
+      });
+      el.addEventListener("change", function () {
+        if (el.getAttribute("aria-invalid") === "true") validateField(el);
+      });
     });
 
     const setSending = function (sending) {
@@ -253,13 +302,18 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
       }
 
       if (!FORM_CONFIGURED) {
-        showStatus("error", "El formulario todavía no está configurado, así que no se ha enviado. Escríbenos por email mientras tanto.");
+        showStatus(
+          "error",
+          "El formulario todavía no está configurado, así que no se ha enviado. Escríbenos por email mientras tanto.",
+        );
         return;
       }
 
       const modulos = Array.prototype.map.call(
         form.querySelectorAll('input[name="modulos"]:checked'),
-        function (c) { return c.value; }
+        function (c) {
+          return c.value;
+        },
       );
 
       const payload = {
@@ -272,7 +326,7 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
         mensaje: form.elements.mensaje.value.trim(),
         privacidad: "Aceptada",
         _subject: "Solicitud de información · IntegriQuality",
-        _replyto: form.elements.email.value.trim()
+        _replyto: form.elements.email.value.trim(),
       };
 
       setSending(true);
@@ -280,24 +334,48 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
 
       fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(payload)
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(payload),
       })
         .then(function (res) {
           if (res.ok) {
             form.reset();
-            showStatus("ok", "¡Gracias! Hemos recibido tu solicitud y te responderemos lo antes posible.");
+            showStatus(
+              "ok",
+              "¡Gracias! Hemos recibido tu solicitud y te responderemos lo antes posible.",
+            );
             return;
           }
-          return res.json().catch(function () { return {}; }).then(function (data) {
-            const detail = data && Array.isArray(data.errors)
-              ? data.errors.map(function (er) { return er.message; }).join(" ")
-              : "";
-            showStatus("error", "No se ha podido enviar el formulario. " + (detail ? detail + " " : "") + "Inténtalo de nuevo o escríbenos por email.");
-          });
+          return res
+            .json()
+            .catch(function () {
+              return {};
+            })
+            .then(function (data) {
+              const detail =
+                data && Array.isArray(data.errors)
+                  ? data.errors
+                      .map(function (er) {
+                        return er.message;
+                      })
+                      .join(" ")
+                  : "";
+              showStatus(
+                "error",
+                "No se ha podido enviar el formulario. " +
+                  (detail ? detail + " " : "") +
+                  "Inténtalo de nuevo o escríbenos por email.",
+              );
+            });
         })
         .catch(function () {
-          showStatus("error", "No se ha podido conectar. Comprueba tu conexión e inténtalo de nuevo, o escríbenos por email.");
+          showStatus(
+            "error",
+            "No se ha podido conectar. Comprueba tu conexión e inténtalo de nuevo, o escríbenos por email.",
+          );
         })
         .finally(function () {
           setSending(false);
