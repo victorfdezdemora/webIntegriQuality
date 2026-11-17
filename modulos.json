@@ -1,0 +1,257 @@
+{
+  "modulos": [
+    {
+      "id": "fichaje",
+      "nombre": "Fichaje y control horario",
+      "icono": "fichaje",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Registro de jornada desde el ordenador o el móvil, con cálculo automático de horas y exportación.",
+      "descripcion": "Registro de jornada sencillo para el equipo y completo para la administración. Cada persona ficha en segundos y la empresa dispone del registro listo para consultar y exportar.",
+      "funciones": [
+        "Registro de entrada y salida, con motivo cuando corresponda",
+        "Cálculo automático de las horas trabajadas",
+        "Jornada diaria configurable para cada empleado",
+        "Resumen de horas por persona y periodo",
+        "Incidencias de fichaje con corrección por parte de la administración",
+        "Exportación del registro de jornada a Excel y PDF",
+        "Accesible desde el móvil para fichar desde cualquier lugar"
+      ],
+      "ancho": true,
+      "maqueta": "maquetas/fichaje.html"
+    },
+    {
+      "id": "ausencias",
+      "nombre": "Ausencias y vacaciones",
+      "icono": "ausencias",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Solicitudes con justificantes, aprobación por la administración y calendario con aviso de coincidencias.",
+      "descripcion": "Todo el ciclo de una ausencia en un mismo sitio: el empleado la solicita, la administración decide y el calendario se actualiza para que nadie se lleve sorpresas.",
+      "funciones": [
+        "Solicitud de vacaciones y otros tipos de ausencia",
+        "Justificantes adjuntos a cada solicitud",
+        "Aprobación o rechazo por parte de la administración",
+        "El empleado consulta el resultado de su solicitud",
+        "Calendario de ausencias del equipo",
+        "Aviso de coincidencias con otras personas del mismo puesto"
+      ],
+      "ancho": true,
+      "maqueta": "maquetas/ausencias.html"
+    },
+    {
+      "id": "no-conformidades",
+      "nombre": "No conformidades",
+      "icono": "no-conformidades",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Registro y seguimiento de las no conformidades detectadas.",
+      "descripcion": "Un lugar común para registrar las no conformidades y saber en qué punto está cada una.",
+      "funciones": [
+        "Registro centralizado de no conformidades",
+        "Seguimiento del estado de cada caso",
+        "Histórico disponible para revisiones y auditorías"
+      ]
+    },
+    {
+      "id": "reclamaciones",
+      "nombre": "Reclamaciones",
+      "icono": "reclamaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Las reclamaciones de clientes, ordenadas y con seguimiento.",
+      "descripcion": "Gestiona las reclamaciones recibidas sin depender de correos sueltos ni hojas de cálculo.",
+      "funciones": [
+        "Registro de cada reclamación",
+        "Seguimiento hasta su resolución",
+        "Histórico de reclamaciones consultable"
+      ]
+    },
+    {
+      "id": "proveedores",
+      "nombre": "Proveedores",
+      "icono": "proveedores",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "La información de tus proveedores en un solo sitio.",
+      "descripcion": "Centraliza los datos de tus proveedores para que el equipo autorizado los tenga siempre a mano.",
+      "funciones": [
+        "Listado centralizado de proveedores",
+        "Ficha con la información de cada proveedor",
+        "Consulta rápida desde la aplicación"
+      ]
+    },
+    {
+      "id": "mantenimiento",
+      "nombre": "Mantenimiento",
+      "icono": "mantenimiento",
+      "estados": [
+        "ok",
+        "custom"
+      ],
+      "resumen": "Registro del mantenimiento, adaptable a la forma de trabajar de cada empresa.",
+      "descripcion": "Cada empresa mantiene cosas distintas y de forma distinta. El módulo se adapta a tus equipos, instalaciones y procesos.",
+      "funciones": [
+        "Registro de las tareas de mantenimiento",
+        "Adaptable a los equipos, instalaciones y procesos de tu empresa",
+        "Histórico de actuaciones realizadas"
+      ]
+    },
+    {
+      "id": "maquinaria",
+      "nombre": "Maquinaria",
+      "icono": "maquinaria",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Las máquinas y equipos de la empresa, con su información asociada.",
+      "descripcion": "Ten localizada la maquinaria de la empresa y la información relevante de cada equipo.",
+      "funciones": [
+        "Listado de maquinaria y equipos",
+        "Ficha con la información de cada equipo",
+        "Consulta rápida desde la aplicación"
+      ]
+    },
+    {
+      "id": "incidencias",
+      "nombre": "Incidencias",
+      "icono": "incidencias",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Comunicación y seguimiento de incidencias internas.",
+      "descripcion": "Registra las incidencias que surgen en el día a día y sigue su evolución hasta cerrarlas.",
+      "funciones": [
+        "Registro de incidencias",
+        "Seguimiento del estado de cada una",
+        "Histórico consultable"
+      ]
+    },
+    {
+      "id": "auditorias",
+      "nombre": "Auditorías",
+      "icono": "auditorias",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Auditorías internas y externas organizadas en un mismo lugar.",
+      "descripcion": "Reúne la información de tus auditorías internas y externas para prepararlas y consultarlas con facilidad.",
+      "funciones": [
+        "Registro de auditorías internas y externas",
+        "Información y resultados de cada auditoría en un mismo lugar",
+        "Histórico para preparar las siguientes"
+      ]
+    },
+    {
+      "id": "inventario",
+      "nombre": "Inventario",
+      "icono": "inventario",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Control del material y los artículos de la empresa.",
+      "descripcion": "Sabe qué tienes y dónde, sin hojas de cálculo dispersas.",
+      "funciones": [
+        "Registro de artículos",
+        "Consulta del inventario desde la aplicación"
+      ]
+    },
+    {
+      "id": "documental",
+      "nombre": "Gestión documental",
+      "icono": "documental",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Almacenamiento de los archivos de la empresa.",
+      "descripcion": "Guarda la documentación de la empresa dentro de la propia aplicación, junto al resto de la información.",
+      "funciones": [
+        "Subida y almacenamiento de archivos",
+        "Documentación centralizada y accesible desde la aplicación"
+      ]
+    },
+    {
+      "id": "usuarios",
+      "nombre": "Usuarios y roles",
+      "icono": "usuarios",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Alta de usuarios y roles de administrador y empleado.",
+      "descripcion": "Cada persona accede con su usuario y ve lo que le corresponde según su rol.",
+      "funciones": [
+        "Alta y gestión de usuarios",
+        "Roles de administrador y empleado",
+        "Cada usuario ve las funciones propias de su rol"
+      ]
+    },
+    {
+      "id": "notificaciones",
+      "nombre": "Notificaciones",
+      "icono": "notificaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Avisos en la aplicación y por email para que nada se quede pendiente.",
+      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación y por correo electrónico.",
+      "funciones": [
+        "Campana de avisos dentro de la aplicación",
+        "Avisos por email",
+        "Aprobación o rechazo de ausencias",
+        "Recordatorio de fichaje olvidado",
+        "Aviso de caducidades"
+      ],
+      "maqueta": "maquetas/notificaciones.html"
+    },
+    {
+      "id": "actividad",
+      "nombre": "Registro de actividad",
+      "icono": "actividad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Trazabilidad técnica de las acciones relevantes, con control de integridad.",
+      "descripcion": "Trazabilidad técnica: cada acción relevante que se realiza en la aplicación queda registrada.",
+      "funciones": [
+        "Registro de las acciones relevantes realizadas en la aplicación",
+        "Control de integridad de los registros",
+        "Útil para revisar qué ocurrió y cuándo"
+      ]
+    },
+    {
+      "id": "graficos",
+      "nombre": "Gráficos y cuadros de mando",
+      "icono": "graficos",
+      "estados": [
+        "custom"
+      ],
+      "resumen": "Indicadores diseñados según lo que cada empresa quiere ver.",
+      "descripcion": "No hay dos empresas que miren los mismos indicadores. Definimos contigo qué quieres ver y lo preparamos para tu instancia.",
+      "funciones": [
+        "Indicadores definidos según tus necesidades",
+        "Gráficos a partir de los datos de tus módulos",
+        "Se amplían o cambian cuando lo necesites"
+      ]
+    },
+    {
+      "id": "facturacion",
+      "nombre": "Facturación",
+      "icono": "facturacion",
+      "estados": [
+        "dev"
+      ],
+      "resumen": "Facturación electrónica mediante proveedor externo. En desarrollo.",
+      "descripcion": "Módulo en desarrollo. Está previsto que la facturación electrónica se realice mediante la integración con un proveedor externo especializado, con vistas a VeriFactu.",
+      "funciones": [
+        "Facturación electrónica mediante proveedor externo",
+        "Adaptación a VeriFactu prevista a través de dicho proveedor",
+        "Alcance y disponibilidad pendientes de confirmar al finalizar el desarrollo"
+      ]
+    }
+  ]
+}
