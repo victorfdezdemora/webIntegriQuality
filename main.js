@@ -15,7 +15,7 @@ const DEMO_URL = "https://google.com";
 
 // Endpoint de Formspree para el formulario de contacto.
 // ⚠️ CAMBIA "TU_ID_AQUI" por el identificador de tu formulario en https://formspree.io
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/TU_ID_AQUI";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xvkaaval";
 
 /* -------------------------------------------------------------------------- */
 
