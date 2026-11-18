@@ -4,6 +4,7 @@
       "id": "fichaje",
       "nombre": "Fichaje y control horario",
       "icono": "fichaje",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -17,14 +18,13 @@
         "Incidencias de fichaje con corrección por parte de la administración",
         "Exportación del registro de jornada a Excel y PDF",
         "Accesible desde el móvil para fichar desde cualquier lugar"
-      ],
-      "ancho": true,
-      "maqueta": "maquetas/fichaje.html"
+      ]
     },
     {
       "id": "ausencias",
       "nombre": "Ausencias y vacaciones",
       "icono": "ausencias",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -37,22 +37,23 @@
         "El empleado consulta el resultado de su solicitud",
         "Calendario de ausencias del equipo",
         "Aviso de coincidencias con otras personas del mismo puesto"
-      ],
-      "ancho": true,
-      "maqueta": "maquetas/ausencias.html"
+      ]
     },
     {
       "id": "no-conformidades",
       "nombre": "No conformidades",
       "icono": "no-conformidades",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
-      "resumen": "Registro y seguimiento de las no conformidades detectadas.",
-      "descripcion": "Un lugar común para registrar las no conformidades y saber en qué punto está cada una.",
+      "resumen": "Registro y seguimiento de las no conformidades, con acción de mejora asociada.",
+      "descripcion": "Un lugar común para registrar los problemas y saber en qué punto está cada uno. Cada caso nuevo abre su acción de mejora.",
       "funciones": [
         "Registro centralizado de no conformidades",
         "Seguimiento del estado de cada caso",
+        "Se crea automáticamente la acción correctiva asociada",
+        "Importación desde CSV y exportación a Excel",
         "Histórico disponible para revisiones y auditorías"
       ]
     },
@@ -60,6 +61,7 @@
       "id": "reclamaciones",
       "nombre": "Reclamaciones",
       "icono": "reclamaciones",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -75,6 +77,7 @@
       "id": "proveedores",
       "nombre": "Proveedores",
       "icono": "proveedores",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -90,22 +93,27 @@
       "id": "mantenimiento",
       "nombre": "Mantenimiento",
       "icono": "mantenimiento",
+      "grupo": "Operaciones",
       "estados": [
         "ok",
         "custom"
       ],
-      "resumen": "Registro del mantenimiento, adaptable a la forma de trabajar de cada empresa.",
-      "descripcion": "Cada empresa mantiene cosas distintas y de forma distinta. El módulo se adapta a tus equipos, instalaciones y procesos.",
+      "resumen": "Planes de mantenimiento periódico y partes de trabajo por equipo.",
+      "descripcion": "Cada equipo tiene su calendario de revisiones y cada intervención queda anotada. Adaptable a los equipos y procesos de tu negocio.",
       "funciones": [
-        "Registro de las tareas de mantenimiento",
-        "Adaptable a los equipos, instalaciones y procesos de tu empresa",
-        "Histórico de actuaciones realizadas"
+        "Planes periódicos por equipo (cada cierto número de días)",
+        "Partes de trabajo preventivos y correctivos",
+        "Al anotar un parte preventivo se adelanta la próxima revisión",
+        "Estado de cada plan: al día, próximo o vencido",
+        "Avisos en la campana y archivos adjuntos por parte",
+        "Adaptable a los equipos, instalaciones y procesos de tu empresa"
       ]
     },
     {
       "id": "maquinaria",
       "nombre": "Maquinaria",
       "icono": "maquinaria",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -118,100 +126,102 @@
       ]
     },
     {
-      "id": "incidencias",
-      "nombre": "Incidencias",
-      "icono": "incidencias",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Comunicación y seguimiento de incidencias internas.",
-      "descripcion": "Registra las incidencias que surgen en el día a día y sigue su evolución hasta cerrarlas.",
-      "funciones": [
-        "Registro de incidencias",
-        "Seguimiento del estado de cada una",
-        "Histórico consultable"
-      ]
-    },
-    {
       "id": "auditorias",
       "nombre": "Auditorías",
       "icono": "auditorias",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
-      "resumen": "Auditorías internas y externas organizadas en un mismo lugar.",
-      "descripcion": "Reúne la información de tus auditorías internas y externas para prepararlas y consultarlas con facilidad.",
+      "resumen": "Auditorías internas planificadas, con lista de comprobación y hallazgos.",
+      "descripcion": "Planifica tus auditorías, anota lo que encuentras y convierte cada problema en una acción de mejora.",
       "funciones": [
-        "Registro de auditorías internas y externas",
-        "Información y resultados de cada auditoría en un mismo lugar",
-        "Histórico para preparar las siguientes"
+        "Planificación de auditorías: planificada, en curso y cerrada",
+        "Lista de comprobación y conclusiones",
+        "Hallazgos: conformidad, observación, no conformidad u oportunidad de mejora",
+        "Una no conformidad detectada se enlaza o se abre desde la propia auditoría",
+        "Avisos de auditorías próximas o vencidas",
+        "Archivos adjuntos a cada auditoría"
       ]
     },
     {
       "id": "inventario",
       "nombre": "Inventario",
       "icono": "inventario",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
-      "resumen": "Control del material y los artículos de la empresa.",
-      "descripcion": "Sabe qué tienes y dónde, sin hojas de cálculo dispersas.",
+      "resumen": "Existencias de tu almacén al día, con aviso cuando algo se acaba.",
+      "descripcion": "Sabe qué tienes, cuánto queda y cuándo toca reponer, sin hojas de cálculo dispersas.",
       "funciones": [
-        "Registro de artículos",
-        "Consulta del inventario desde la aplicación"
+        "Alta de artículos con unidad, ubicación y stock mínimo",
+        "Entradas, salidas y ajustes que quedan anotados",
+        "El stock se calcula solo a partir de los movimientos",
+        "Estado de cada artículo: sin stock, bajo el mínimo o correcto",
+        "Aviso en la campana cuando un artículo baja del mínimo",
+        "Exportación a Excel de artículos y movimientos"
       ]
     },
     {
       "id": "documental",
       "nombre": "Gestión documental",
       "icono": "documental",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
-      "resumen": "Almacenamiento de los archivos de la empresa.",
-      "descripcion": "Guarda la documentación de la empresa dentro de la propia aplicación, junto al resto de la información.",
+      "resumen": "Documentos con versiones, aprobación y avisos de revisión.",
+      "descripcion": "Mantén los documentos de tu negocio ordenados: procedimientos, instrucciones, contratos tipo. Todo el equipo consulta siempre la versión vigente.",
       "funciones": [
-        "Subida y almacenamiento de archivos",
-        "Documentación centralizada y accesible desde la aplicación"
+        "Documentos con código propio y archivos adjuntos",
+        "Versiones: borrador, vigente y obsoleta",
+        "Aprobación por parte de la administración",
+        "Los documentos no se borran: queda el histórico",
+        "Avisos de aprobación pendiente y de revisión próxima"
       ]
     },
     {
       "id": "usuarios",
       "nombre": "Usuarios y roles",
       "icono": "usuarios",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
-      "resumen": "Alta de usuarios y roles de administrador y empleado.",
-      "descripcion": "Cada persona accede con su usuario y ve lo que le corresponde según su rol.",
+      "resumen": "Cada persona con su acceso, sus permisos y una capa extra de seguridad.",
+      "descripcion": "Decide quién puede ver y quién puede modificar cada parte de la aplicación. Tú creas los roles que necesite tu negocio y cada persona accede con su usuario.",
       "funciones": [
-        "Alta y gestión de usuarios",
-        "Roles de administrador y empleado",
-        "Cada usuario ve las funciones propias de su rol"
+        "Alta y gestión de usuarios, con foto de perfil",
+        "Roles propios: tú decides cómo se llaman y qué puede hacer cada uno",
+        "Permisos de ver, crear o modificar para cada módulo",
+        "Doble verificación al entrar con el móvil, activable por usuario",
+        "Cada usuario ve solo lo que le corresponde según su rol"
       ]
     },
     {
       "id": "notificaciones",
       "nombre": "Notificaciones",
       "icono": "notificaciones",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
-      "resumen": "Avisos en la aplicación y por email para que nada se quede pendiente.",
-      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación y por correo electrónico.",
+      "resumen": "Avisos dentro de la aplicación para que nada se quede pendiente.",
+      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación, y cada persona puede silenciar los tipos que no le interesan.",
       "funciones": [
         "Campana de avisos dentro de la aplicación",
-        "Avisos por email",
+        "Avisos silenciables por tipo desde Mis ajustes",
         "Aprobación o rechazo de ausencias",
         "Recordatorio de fichaje olvidado",
         "Aviso de caducidades"
-      ],
-      "maqueta": "maquetas/notificaciones.html"
+      ]
     },
     {
       "id": "actividad",
       "nombre": "Registro de actividad",
       "icono": "actividad",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
@@ -227,6 +237,7 @@
       "id": "graficos",
       "nombre": "Gráficos y cuadros de mando",
       "icono": "graficos",
+      "grupo": "Administración",
       "estados": [
         "custom"
       ],
@@ -242,6 +253,7 @@
       "id": "facturacion",
       "nombre": "Facturación",
       "icono": "facturacion",
+      "grupo": "Administración",
       "estados": [
         "dev"
       ],
@@ -251,6 +263,326 @@
         "Facturación electrónica mediante proveedor externo",
         "Adaptación a VeriFactu prevista a través de dicho proveedor",
         "Alcance y disponibilidad pendientes de confirmar al finalizar el desarrollo"
+      ]
+    },
+    {
+      "id": "acciones-correctivas",
+      "nombre": "Acciones correctivas",
+      "icono": "no-conformidades",
+      "grupo": "Calidad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Cada problema detectado con su causa, su acción y su comprobación.",
+      "descripcion": "Para que un problema no vuelva a repetirse: se anota la causa, lo que se hace para corregirlo y si ha funcionado.",
+      "funciones": [
+        "Se crea una acción por cada no conformidad nueva",
+        "Estados: abierta, en curso, pendiente de verificar y cerrada",
+        "Para cerrar hay que indicar causa, acción y si fue eficaz",
+        "Responsable y plazo para cada acción",
+        "Avisos de plazos próximos o vencidos",
+        "Archivos adjuntos y exportación a Excel"
+      ]
+    },
+    {
+      "id": "calibraciones",
+      "nombre": "Calibraciones",
+      "icono": "maquinaria",
+      "grupo": "Operaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Controla cuándo toca revisar o calibrar cada equipo.",
+      "descripcion": "Útil para balanzas, termómetros, básculas o cualquier equipo de medida: sabrás cuáles están al día y cuáles no.",
+      "funciones": [
+        "Historial de calibraciones por equipo",
+        "Resultado apto o no apto, con justificante adjunto",
+        "Estado: vigente, próxima a vencer, vencida o no apta",
+        "Avisos en la campana antes del vencimiento"
+      ]
+    },
+    {
+      "id": "formacion",
+      "nombre": "Formación del personal",
+      "icono": "usuarios",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Cursos y carnés de cada empleado, con aviso antes de que caduquen.",
+      "descripcion": "Ten a mano qué formación tiene cada persona del equipo y cuándo hay que renovarla: carné de carretillas, manipulador de alimentos, prevención…",
+      "funciones": [
+        "Cursos y carnés por empleado con justificante adjunto",
+        "Estados: vigente, próxima a caducar, caducada o renovada",
+        "Al repetir un curso, la renovación sustituye al anterior",
+        "Avisos de caducidad en la campana",
+        "Exportación a Excel"
+      ]
+    },
+    {
+      "id": "epi-salud",
+      "nombre": "EPI y vigilancia de la salud",
+      "icono": "generico",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Entrega de equipos de protección y control de reconocimientos médicos.",
+      "descripcion": "Anota qué equipo de protección se ha entregado a cada persona y cuándo toca renovarlo o repetir el reconocimiento médico.",
+      "funciones": [
+        "Entregas de EPI por empleado: talla, renovación y acuse de recibo",
+        "Justificante adjunto de cada entrega",
+        "Reconocimientos médicos con fecha, resultado y próxima fecha, sin datos clínicos",
+        "Avisos de renovaciones y reconocimientos próximos o vencidos",
+        "Exportación a Excel"
+      ]
+    },
+    {
+      "id": "incidentes-laborales",
+      "nombre": "Incidentes y accidentes laborales",
+      "icono": "incidencias",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Partes de accidente, incidente o casi-accidente con medidas y plazos.",
+      "descripcion": "Registra lo que ocurre en el trabajo, aprende de ello y comprueba que las medidas se ponen en marcha.",
+      "funciones": [
+        "Partes de accidente, incidente o casi-accidente (leve, grave o muy grave)",
+        "Causas, medidas, responsable y plazo",
+        "Estados: abierto, en investigación y cerrado",
+        "Un parte cerrado no se modifica; los errores se corrigen con uno nuevo",
+        "Avisos de medidas con plazo próximo o vencido",
+        "Archivos adjuntos y exportación a Excel"
+      ]
+    },
+    {
+      "id": "riesgos",
+      "nombre": "Riesgos y oportunidades",
+      "icono": "no-conformidades",
+      "grupo": "Calidad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Identifica lo que puede salir mal y lo que puedes aprovechar.",
+      "descripcion": "Una matriz sencilla para valorar probabilidad e impacto, decidir qué hacer y revisarlo cada cierto tiempo.",
+      "funciones": [
+        "Matriz de probabilidad por impacto con nivel bajo, medio o alto",
+        "Estados: identificado, en tratamiento, controlado y cerrado",
+        "Revisiones periódicas que quedan registradas",
+        "Avisos de revisiones próximas o vencidas",
+        "Archivos adjuntos"
+      ]
+    },
+    {
+      "id": "objetivos",
+      "nombre": "Objetivos e indicadores",
+      "icono": "graficos",
+      "grupo": "Calidad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Objetivos con meta, semáforo y evolución en el tiempo.",
+      "descripcion": "Define qué quieres conseguir y comprueba de un vistazo si vas bien.",
+      "funciones": [
+        "Meta, sentido (mayor, menor o igual) y periodicidad",
+        "Semáforo, tendencia y gráfico de evolución",
+        "Indicadores que se calculan solos a partir de otros módulos",
+        "Indicadores personalizados",
+        "Los objetivos se desactivan, no se borran"
+      ]
+    },
+    {
+      "id": "satisfaccion",
+      "nombre": "Satisfacción del cliente",
+      "icono": "reclamaciones",
+      "grupo": "Calidad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Valoraciones de tus clientes con nota media y evolución.",
+      "descripcion": "Mide cómo te ven tus clientes y reacciona rápido cuando alguien queda descontento.",
+      "funciones": [
+        "Valoraciones de 0 a 10 por cliente",
+        "Nota media, NPS y evolución en el tiempo",
+        "Aviso a la administración cuando llega una valoración baja",
+        "Selector de clientes con escritura libre"
+      ]
+    },
+    {
+      "id": "evaluacion-proveedores",
+      "nombre": "Evaluación de proveedores",
+      "icono": "proveedores",
+      "grupo": "Operaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Puntúa a tus proveedores y decide con quién seguir trabajando.",
+      "descripcion": "Valora calidad, plazo e incidencias de cada proveedor y deja fijada la fecha de la próxima reevaluación.",
+      "funciones": [
+        "Puntuaciones de 0 a 10 en calidad, plazo e incidencias",
+        "Resultado: aprobado, condicionado o bloqueado",
+        "Fecha de reevaluación",
+        "Las evaluaciones no se editan: la vigente es la más reciente",
+        "Tiene en cuenta las no conformidades del proveedor"
+      ]
+    },
+    {
+      "id": "recepcion-mercancias",
+      "nombre": "Recepción de mercancías",
+      "icono": "inventario",
+      "grupo": "Operaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Anota lo que llega, de quién y en qué estado.",
+      "descripcion": "Registra cada entrega con su albarán y su lote, y sigue el rastro de un lote cuando lo necesites.",
+      "funciones": [
+        "Entrada con proveedor, albarán, lote y producto",
+        "Resultado: aceptada, condicionada o rechazada, con motivo",
+        "Un rechazo abre automáticamente la no conformidad",
+        "Consulta de trazabilidad por lote",
+        "Archivos adjuntos"
+      ]
+    },
+    {
+      "id": "revision-direccion",
+      "nombre": "Revisión por la dirección",
+      "icono": "auditorias",
+      "grupo": "Calidad",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Acta de revisión con los datos clave del negocio ya recopilados.",
+      "descripcion": "Prepara la reunión de revisión con las cifras al día y deja constancia de asistentes, decisiones y acuerdos.",
+      "funciones": [
+        "Acta por periodo con asistentes, decisiones y acuerdos",
+        "Datos de objetivos, no conformidades, acciones, reclamaciones, satisfacción, proveedores, formación e incidentes",
+        "Borrador editable y actualizable hasta su cierre",
+        "El acta cerrada no se modifica",
+        "Archivos adjuntos"
+      ]
+    },
+    {
+      "id": "canal-interno",
+      "nombre": "Canal interno de información",
+      "icono": "incidencias",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Un canal confidencial para que cualquiera comunique una irregularidad.",
+      "descripcion": "Cualquier persona puede comunicar un problema, también sin iniciar sesión, y la empresa lo gestiona con seguimiento. Te ayuda a organizar la gestión de estas comunicaciones.",
+      "funciones": [
+        "Formulario público con código para seguir la comunicación",
+        "Gestión interna reservada a las personas responsables",
+        "Comunicaciones y seguimientos que solo se añaden",
+        "Protección de los datos de quien comunica",
+        "Libro-registro exportable a Excel"
+      ]
+    },
+    {
+      "id": "turnos",
+      "nombre": "Turnos y cuadrante",
+      "icono": "fichaje",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Planifica quién trabaja cada día y en qué horario.",
+      "descripcion": "Plantillas de turno y cuadrante del equipo; cada persona consulta el suyo.",
+      "funciones": [
+        "Plantillas de turno con hora de inicio y fin, también nocturnos",
+        "Asignación de un turno por empleado y día",
+        "Avisos de descanso insuficiente",
+        "Avisos de turno en festivo o en día con ausencia aprobada",
+        "Cada empleado ve su propio cuadrante"
+      ]
+    },
+    {
+      "id": "festivos",
+      "nombre": "Festivos y vacaciones",
+      "icono": "ausencias",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Calendario de festivos y saldo de vacaciones por empleado.",
+      "descripcion": "Los festivos de tu localidad se descuentan al pedir ausencias y cada persona sabe cuántos días le quedan.",
+      "funciones": [
+        "Calendario por país, comunidad y municipio",
+        "Los festivos no se cuentan como días de ausencia",
+        "Saldo de vacaciones por empleado y año",
+        "Consulta para todo el equipo; edición para la administración"
+      ]
+    },
+    {
+      "id": "correcciones-fichaje",
+      "nombre": "Correcciones de fichaje",
+      "icono": "fichaje",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Pide corregir un fichaje y que lo revise otra persona.",
+      "descripcion": "Si alguien olvida fichar o se equivoca, lo solicita con su motivo y la administración lo resuelve dejando constancia.",
+      "funciones": [
+        "Solicitud de añadir, corregir o eliminar un fichaje con motivo",
+        "Resolución por un administrador distinto del solicitante",
+        "Para rechazar hay que escribir un comentario",
+        "Al aprobar se aplica el cambio en el registro de jornada"
+      ]
+    },
+    {
+      "id": "fichaje-inspeccion",
+      "nombre": "Fichaje para Inspección",
+      "icono": "fichaje",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Consulta del registro de jornada preparada para una inspección.",
+      "descripcion": "Un acceso de solo lectura al registro de jornada, con las correcciones visibles y exportación.",
+      "funciones": [
+        "Consulta de fichajes con correcciones y eliminados",
+        "Exportación a Excel y PDF",
+        "Perfil de inspección de solo lectura",
+        "Cada consulta queda registrada",
+        "Conservación de los fichajes durante un periodo mínimo"
+      ]
+    },
+    {
+      "id": "mis-ajustes",
+      "nombre": "Mis ajustes",
+      "icono": "generico",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Cada persona adapta la aplicación a su gusto.",
+      "descripcion": "Preferencias personales que no afectan al resto del equipo.",
+      "funciones": [
+        "Tema claro u oscuro y tamaño de letra",
+        "Densidad y filas por página",
+        "Página de inicio y formato de hora",
+        "Elegir qué avisos recibir",
+        "Cambio de contraseña"
+      ]
+    },
+    {
+      "id": "busqueda-global",
+      "nombre": "Búsqueda global",
+      "icono": "generico",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Encuentra cualquier registro desde la barra superior.",
+      "descripcion": "Escribe lo que buscas y llega directo al registro, sin recorrer los menús.",
+      "funciones": [
+        "Búsqueda en casi todos los módulos a la vez",
+        "Solo muestra lo que tu rol puede ver",
+        "Abre el registro directamente al elegirlo"
       ]
     }
   ]

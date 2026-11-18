@@ -1,25 +1,25 @@
 /* ==========================================================================
    IntegriQuality · Hoja de estilos única
-   Para cambiar el color de acento, modifica --accent (y --accent-hover).
+   Color de acento: el mismo verde azulado de la app (--accent y --accent-hover; modo oscuro más abajo).
    ========================================================================== */
 
 :root {
   color-scheme: light dark;
 
   /* Acento (único color de marca) */
-  --accent: #0071e3;
-  --accent-hover: #0062c4;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
   --on-accent: #ffffff;
-  --link: #0066cc;
+  --link: #0f766e;
   --accent-soft: color-mix(in srgb, var(--accent) 10%, transparent);
   --accent-soft-2: color-mix(in srgb, var(--accent) 18%, transparent);
 
   /* Superficies y texto */
   --bg: #ffffff;
-  --bg-alt: #f5f5f7;
+  --bg-alt: #f2f7f6;
   --surface: #ffffff;
-  --surface-2: #f5f5f7;
-  --surface-3: #e8e8ed;
+  --surface-2: #f2f7f6;
+  --surface-3: #e3ece9;
   --text: #1d1d1f;
   --text-2: #6e6e73;
   --border: rgba(0, 0, 0, 0.1);
@@ -52,21 +52,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #0071e3;
-    --accent-hover: #1a82f0;
-    --link: #2997ff;
-    --accent-soft: color-mix(in srgb, #2997ff 16%, transparent);
-    --accent-soft-2: color-mix(in srgb, #2997ff 26%, transparent);
+    --accent: #2ab3a6;
+    --accent-hover: #4fd1c5;
+    --on-accent: #04201d;
+    --link: #2ab3a6;
+    --accent-soft: color-mix(in srgb, #2ab3a6 16%, transparent);
+    --accent-soft-2: color-mix(in srgb, #2ab3a6 26%, transparent);
 
-    --bg: #000000;
-    --bg-alt: #101012;
-    --surface: #1c1c1e;
-    --surface-2: #2c2c2e;
-    --surface-3: #3a3a3c;
-    --text: #f5f5f7;
-    --text-2: #a1a1a6;
-    --border: rgba(255, 255, 255, 0.14);
-    --header-bg: rgba(22, 22, 23, 0.78);
+    --bg: #0e1413;
+    --bg-alt: #121a19;
+    --surface: #171e1d;
+    --surface-2: #1d2524;
+    --surface-3: #2a3533;
+    --text: #e8ecec;
+    --text-2: #a6b0ae;
+    --border: #3a4644;
+    --header-bg: rgba(23, 30, 29, 0.78);
 
     --ok: #4cd16f;
     --ok-soft: rgba(76, 209, 111, 0.16);
@@ -465,11 +466,11 @@ a.card-link .text-link { margin-top: auto; padding-top: 14px; }
   left: 0; top: 0.2em;
   width: 20px; height: 20px;
   border-radius: 50%;
-  background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%230071e3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px no-repeat;
+  background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%230f766e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px no-repeat;
 }
 @media (prefers-color-scheme: dark) {
   .checklist li::before {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%232997ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.2l2.6 2.6L14 7.4' fill='none' stroke='%232ab3a6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   }
 }
 
@@ -757,6 +758,10 @@ a.completar { text-decoration: underline; }
 }
 .anchor-nav a:hover { background: var(--accent-soft); color: var(--link); }
 
+.anchor-groups { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start; }
+.anchor-groups .index-group { margin-top: 0; }
+.index-group .anchor-nav { padding: 0 14px 14px; }
+.index-group .count { font-weight: 500; font-size: 0.85rem; color: var(--text-2); }
 .modules-list { display: grid; gap: 20px; }
 @media (min-width: 900px) { .modules-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
@@ -909,6 +914,18 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; }
 }
 .check input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--accent); flex-shrink: 0; }
 .check.plain { background: none; padding: 0; }
+.check-help { margin: 0 0 10px; font-size: 0.9rem; }
+.check-group { margin-top: 8px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
+.check-group summary {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px;
+  font-weight: 600; font-size: 0.95rem; cursor: pointer; list-style: none;
+}
+.check-group summary::-webkit-details-marker { display: none; }
+.check-group summary::after { content: "+"; margin-left: auto; font-size: 1.2rem; line-height: 1; color: var(--text-2); }
+.check-group[open] summary::after { content: "\2212"; }
+.check-group:has(input:checked) summary::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+.check-group .checks { padding: 0 12px 12px; }
+.check-extra { margin-top: 8px; }
 
 .hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
@@ -990,3 +1007,15 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; }
   body { background: #fff; color: #000; }
   .completar { background: #fff4b8; color: #000; }
 }
+
+/* ---------- Capturas reales de la app ---------- */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); box-shadow: var(--shadow-sm); background: #fff; }
+.shot figcaption { margin-top: 12px; color: var(--text-2); font-size: 0.95rem; }
+.hero-visual .shot { max-width: 1080px; margin-inline: auto; }
+.shots-grid { display: grid; gap: 48px; max-width: 1000px; margin-inline: auto; }
+.shots-note { margin-top: 28px; text-align: center; }
+.split-shot { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 768px) { .split-shot { grid-template-columns: minmax(0, 1fr) auto; gap: 56px; } }
+.shot-phone { max-width: 250px; margin-inline: auto; }
+.shot-phone img { border-radius: 18px; }
