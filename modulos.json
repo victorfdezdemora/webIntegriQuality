@@ -17,9 +17,7 @@
         "Incidencias de fichaje con corrección por parte de la administración",
         "Exportación del registro de jornada a Excel y PDF",
         "Accesible desde el móvil para fichar desde cualquier lugar"
-      ],
-      "ancho": true,
-      "maqueta": "maquetas/fichaje.html"
+      ]
     },
     {
       "id": "ausencias",
@@ -37,9 +35,7 @@
         "El empleado consulta el resultado de su solicitud",
         "Calendario de ausencias del equipo",
         "Aviso de coincidencias con otras personas del mismo puesto"
-      ],
-      "ancho": true,
-      "maqueta": "maquetas/ausencias.html"
+      ]
     },
     {
       "id": "no-conformidades",
@@ -222,8 +218,7 @@
         "Aprobación o rechazo de ausencias",
         "Recordatorio de fichaje olvidado",
         "Aviso de caducidades"
-      ],
-      "maqueta": "maquetas/notificaciones.html"
+      ]
     },
     {
       "id": "actividad",

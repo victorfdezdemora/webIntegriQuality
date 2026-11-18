@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Regenera las tarjetas de index.html y las fichas de modulos.html a partir de modulos.json.
+"""Regenera las fichas de modulos.html y la lista de módulos del formulario de contacto.html a partir de modulos.json.
 
 Uso:  python3 build.py            -> regenera las páginas
       python3 build.py --check    -> solo valida (no escribe nada)
 
 Lo único que se edita a mano para cambiar los módulos es modulos.json.
-Las zonas generadas están entre las marcas <!-- MODULOS:...:INICIO --> y <!-- MODULOS:...:FIN -->.
+Las zonas generadas (modulos.html y contacto.html) están entre las marcas <!-- MODULOS:...:INICIO --> y <!-- MODULOS:...:FIN -->.
 """
 import html, json, re, sys
 from pathlib import Path
@@ -63,8 +63,6 @@ def validar(modulos):
         for t in textos:
             for patron, motivo in PROHIBIDO:
                 assert not re.search(patron, t, re.I), f"{mid}: contiene {motivo}: «{t}»"
-        if m.get("maqueta"):
-            assert (RAIZ / m["maqueta"]).is_file(), f"{mid}: no existe {m['maqueta']}"
 
 def badges(estados, solo_no_ok=False):
     return "".join(
@@ -72,34 +70,21 @@ def badges(estados, solo_no_ok=False):
         for e in estados if not (solo_no_ok and e == "ok")
     )
 
-def tarjeta(m):
-    extra = badges(m["estados"], True)
-    titulo = esc(m["nombre"]) + (" " + extra if extra else "")
-    return (
-        f'          <a class="card card-link module-card reveal" href="modulos.html#{m["id"]}">'
-        f'<span class="icon-badge">{ICONOS[m["icono"]]}</span><h3>{titulo}</h3><p>{esc(m["resumen"])}</p>'
-        f'<span class="text-link">Ver detalle{FLECHA}</span></a>'
-    )
-
 def ficha(m):
-    ancho = bool(m.get("ancho"))
     cabecera = (
         f'<div class="module-head"><span class="icon-badge">{ICONOS[m["icono"]]}</span><div>'
         f'<h2 id="h-{m["id"]}">{esc(m["nombre"])}</h2><div class="module-badges">{badges(m["estados"])}</div></div></div>'
     )
-    p = '<p class="muted">' if ancho else "<p>"
     lista = "".join(f"<li>{esc(f)}</li>" for f in m["funciones"])
-    cuerpo = f'{cabecera}{p}{esc(m["descripcion"])}</p><ul class="checklist">{lista}</ul>'
-    maqueta = (RAIZ / m["maqueta"]).read_text(encoding="utf8") if m.get("maqueta") else None
-    clase = "module module-wide reveal" if ancho else "module reveal"
-    abre = f'        <article class="{clase}" id="{m["id"]}" aria-labelledby="h-{m["id"]}">'
-    if ancho:
-        assert maqueta is not None, f"{m['id']}: una ficha ancha necesita maqueta"
-        return (
-            f"{abre}\n          <div class=\"module-cols\">\n            <div>{cuerpo}</div>\n"
-            f"            <div>\n{maqueta}</div>\n          </div>\n        </article>"
-        )
-    return f"{abre}\n          {cuerpo}" + (f"\n{maqueta}" if maqueta is not None else "") + "\n        </article>"
+    return (
+        f'        <article class="module reveal" id="{m["id"]}" aria-labelledby="h-{m["id"]}">\n'
+        f'          {cabecera}<p>{esc(m["descripcion"])}</p><ul class="checklist">{lista}</ul>\n'
+        f'        </article>'
+    )
+
+def casilla(m):
+    n = esc(m["nombre"])
+    return f'                  <label class="check"><input type="checkbox" name="modulos" value="{n}">{n}</label>'
 
 def indice(m):
     return f'          <a href="#{m["id"]}">{esc(m["nombre"])}</a>'
@@ -115,14 +100,14 @@ def main():
     if "--check" in sys.argv:
         print(f"modulos.json correcto ({len(modulos)} módulos)")
         return
-    ruta_i, ruta_m = RAIZ / "index.html", RAIZ / "modulos.html"
-    i = reemplazar(ruta_i.read_text(encoding="utf8"), "TARJETAS", "\n".join(tarjeta(m) for m in modulos), "index.html")
+    ruta_c, ruta_m = RAIZ / "contacto.html", RAIZ / "modulos.html"
+    c = reemplazar(ruta_c.read_text(encoding="utf8"), "CONTACTO", "\n".join(casilla(m) for m in modulos), "contacto.html")
     t = ruta_m.read_text(encoding="utf8")
     t = reemplazar(t, "INDICE", "\n".join(indice(m) for m in modulos), "modulos.html")
     t = reemplazar(t, "FICHAS", "\n".join(ficha(m) for m in modulos), "modulos.html")
-    ruta_i.write_text(i, encoding="utf8")
+    ruta_c.write_text(c, encoding="utf8")
     ruta_m.write_text(t, encoding="utf8")
-    print(f"Generadas {len(modulos)} tarjetas y fichas")
+    print(f"Generadas {len(modulos)} fichas y casillas del formulario")
 
 if __name__ == "__main__":
     main()
