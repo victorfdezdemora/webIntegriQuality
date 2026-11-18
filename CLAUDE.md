@@ -37,6 +37,7 @@ El agente diario no solo actualiza los módulos: revisa también que los textos 
 - Los textos (no la estructura, el CSS ni los enlaces) de `index.html`, `como-funciona.html` y `personalizacion.html`, solo para corregir lo que ya no es cierto o para reflejar algo nuevo y relevante de la app.
 - Lenguaje comercial: qué resuelve cada cosa y para qué negocio sirve. La app vale para cualquier negocio (bar, taller, oficina, fábrica), no solo para empresas con ISO.
 - Un módulo solo pasa a `ok` si ya está mezclado en `main` de la app y funciona. Si está a medias, `dev`; si no está mezclado, no aparece.
+- **Si un módulo de `modulos.json` ya no existe en `main` de la app (o nunca existió), se elimina del JSON**, se ejecuta `build.py` y se revisan los textos de `index.html`, `como-funciona.html` y `personalizacion.html` por si lo citan. Al abrir la PR se avisa de qué módulos se han retirado y por qué.
 
 ## Qué no puede escribir nunca
 

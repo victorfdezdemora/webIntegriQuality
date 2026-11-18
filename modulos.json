@@ -119,21 +119,6 @@
       ]
     },
     {
-      "id": "incidencias",
-      "nombre": "Incidencias",
-      "icono": "incidencias",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Comunicación y seguimiento de incidencias internas.",
-      "descripcion": "Registra las incidencias que surgen en el día a día y sigue su evolución hasta cerrarlas.",
-      "funciones": [
-        "Registro de incidencias",
-        "Seguimiento del estado de cada una",
-        "Histórico consultable"
-      ]
-    },
-    {
       "id": "auditorias",
       "nombre": "Auditorías",
       "icono": "auditorias",
