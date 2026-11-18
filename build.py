@@ -102,8 +102,21 @@ def casillas_por_grupo(modulos):
             )
     return "\n".join(bloques)
 
-def indice(m):
-    return f'          <a href="#{m["id"]}">{esc(m["nombre"])}</a>'
+def indice_por_grupo(modulos):
+    """Índice de módulos agrupado como el menú de la app."""
+    bloques = []
+    for g in GRUPOS:
+        enlaces = "\n".join(f'              <a href="#{m["id"]}">{esc(m["nombre"])}</a>' for m in modulos if m["grupo"] == g)
+        if enlaces:
+            bloques.append(
+                f'          <div class="anchor-group">\n            <p class="anchor-group-title">{esc(g)}</p>\n'
+                f'            <div class="anchor-nav">\n{enlaces}\n            </div>\n          </div>'
+            )
+    return "\n".join(bloques)
+
+def ordenados_por_grupo(modulos):
+    """Las fichas siguen el mismo orden que el índice (grupo y, dentro de cada grupo, el orden de modulos.json)."""
+    return [m for g in GRUPOS for m in modulos if m["grupo"] == g]
 
 def reemplazar(texto, zona, contenido, archivo):
     patron = re.compile(r"(<!-- MODULOS:%s:INICIO -->\n).*?(\n[ ]*<!-- MODULOS:%s:FIN -->)" % (zona, zona), re.S)
@@ -119,8 +132,8 @@ def main():
     ruta_c, ruta_m = RAIZ / "contacto.html", RAIZ / "modulos.html"
     c = reemplazar(ruta_c.read_text(encoding="utf8"), "CONTACTO", casillas_por_grupo(modulos), "contacto.html")
     t = ruta_m.read_text(encoding="utf8")
-    t = reemplazar(t, "INDICE", "\n".join(indice(m) for m in modulos), "modulos.html")
-    t = reemplazar(t, "FICHAS", "\n".join(ficha(m) for m in modulos), "modulos.html")
+    t = reemplazar(t, "INDICE", indice_por_grupo(modulos), "modulos.html")
+    t = reemplazar(t, "FICHAS", "\n".join(ficha(m) for m in ordenados_por_grupo(modulos)), "modulos.html")
     ruta_c.write_text(c, encoding="utf8")
     ruta_m.write_text(t, encoding="utf8")
     print(f"Generadas {len(modulos)} fichas y casillas del formulario")
