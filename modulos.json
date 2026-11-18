@@ -210,11 +210,11 @@
       "estados": [
         "ok"
       ],
-      "resumen": "Avisos en la aplicación y por email para que nada se quede pendiente.",
-      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación y por correo electrónico.",
+      "resumen": "Avisos dentro de la aplicación para que nada se quede pendiente.",
+      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación, y cada persona puede silenciar los tipos que no le interesan.",
       "funciones": [
         "Campana de avisos dentro de la aplicación",
-        "Avisos por email",
+        "Avisos silenciables por tipo desde Mis ajustes",
         "Aprobación o rechazo de ausencias",
         "Recordatorio de fichaje olvidado",
         "Aviso de caducidades"
