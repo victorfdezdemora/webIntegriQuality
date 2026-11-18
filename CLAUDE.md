@@ -26,8 +26,10 @@ El agente diario no solo actualiza los módulos: revisa también que los textos 
 
 ## Imágenes y maquetas
 
-- **No se publican capturas, maquetas ni ilustraciones de pantallas de la app**: las que existían eran inventadas y daban a entender un aspecto que la app no tiene. No añadir ninguna, ni dibujada con CSS ni en imagen.
-- Solo se publicarán capturas reales cuando Victor las aporte y las pida expresamente.
+- **Solo hay capturas reales de la app**, aportadas por Victor y guardadas en `img/` (`app-inicio`, `app-nc`, `app-acciones`, `app-objetivos`, `app-turnos`, `app-permisos`, `app-movil`, en WebP). Se hicieron con datos de ejemplo (no hay datos de clientes ni de personas reales) y llevan el pie «Datos de ejemplo».
+- **El agente no crea, sustituye ni retoca imágenes**, ni dibuja pantallas con CSS o ilustraciones que aparenten ser la app. Las capturas nuevas las aporta y pide Victor.
+- Si la app cambia de aspecto o de contenido de forma visible (menú, pantallas retratadas, colores), el agente **no toca las imágenes**: lo anota en la descripción de la PR para que Victor decida si rehace las capturas.
+- Toda captura nueva lleva `alt` descriptivo, `width` y `height`, y `loading="lazy"` salvo la del primer pantallazo.
 
 ## Qué puede escribir el agente diario
 

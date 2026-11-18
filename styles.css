@@ -990,3 +990,15 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; }
   body { background: #fff; color: #000; }
   .completar { background: #fff4b8; color: #000; }
 }
+
+/* ---------- Capturas reales de la app ---------- */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); box-shadow: var(--shadow-sm); background: #fff; }
+.shot figcaption { margin-top: 12px; color: var(--text-2); font-size: 0.95rem; }
+.hero-visual .shot { max-width: 1080px; margin-inline: auto; }
+.shots-grid { display: grid; gap: 48px; max-width: 1000px; margin-inline: auto; }
+.shots-note { margin-top: 28px; text-align: center; }
+.split-shot { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 768px) { .split-shot { grid-template-columns: minmax(0, 1fr) auto; gap: 56px; } }
+.shot-phone { max-width: 250px; margin-inline: auto; }
+.shot-phone img { border-radius: 18px; }
