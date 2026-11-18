@@ -4,6 +4,7 @@
       "id": "fichaje",
       "nombre": "Fichaje y control horario",
       "icono": "fichaje",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -23,6 +24,7 @@
       "id": "ausencias",
       "nombre": "Ausencias y vacaciones",
       "icono": "ausencias",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -41,6 +43,7 @@
       "id": "no-conformidades",
       "nombre": "No conformidades",
       "icono": "no-conformidades",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -58,6 +61,7 @@
       "id": "reclamaciones",
       "nombre": "Reclamaciones",
       "icono": "reclamaciones",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -73,6 +77,7 @@
       "id": "proveedores",
       "nombre": "Proveedores",
       "icono": "proveedores",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -88,6 +93,7 @@
       "id": "mantenimiento",
       "nombre": "Mantenimiento",
       "icono": "mantenimiento",
+      "grupo": "Operaciones",
       "estados": [
         "ok",
         "custom"
@@ -107,6 +113,7 @@
       "id": "maquinaria",
       "nombre": "Maquinaria",
       "icono": "maquinaria",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -122,6 +129,7 @@
       "id": "auditorias",
       "nombre": "Auditorías",
       "icono": "auditorias",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -140,6 +148,7 @@
       "id": "inventario",
       "nombre": "Inventario",
       "icono": "inventario",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -158,6 +167,7 @@
       "id": "documental",
       "nombre": "Gestión documental",
       "icono": "documental",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -175,6 +185,7 @@
       "id": "usuarios",
       "nombre": "Usuarios y roles",
       "icono": "usuarios",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -192,6 +203,7 @@
       "id": "notificaciones",
       "nombre": "Notificaciones",
       "icono": "notificaciones",
+      "grupo": "Administración y herramientas",
       "estados": [
         "ok"
       ],
@@ -209,6 +221,7 @@
       "id": "actividad",
       "nombre": "Registro de actividad",
       "icono": "actividad",
+      "grupo": "Administración y herramientas",
       "estados": [
         "ok"
       ],
@@ -224,6 +237,7 @@
       "id": "graficos",
       "nombre": "Gráficos y cuadros de mando",
       "icono": "graficos",
+      "grupo": "Administración y herramientas",
       "estados": [
         "custom"
       ],
@@ -239,6 +253,7 @@
       "id": "facturacion",
       "nombre": "Facturación",
       "icono": "facturacion",
+      "grupo": "Administración y herramientas",
       "estados": [
         "dev"
       ],
@@ -254,6 +269,7 @@
       "id": "acciones-correctivas",
       "nombre": "Acciones correctivas",
       "icono": "no-conformidades",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -272,6 +288,7 @@
       "id": "calibraciones",
       "nombre": "Calibraciones",
       "icono": "maquinaria",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -288,6 +305,7 @@
       "id": "formacion",
       "nombre": "Formación del personal",
       "icono": "usuarios",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -305,6 +323,7 @@
       "id": "epi-salud",
       "nombre": "EPI y vigilancia de la salud",
       "icono": "generico",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -322,6 +341,7 @@
       "id": "incidentes-laborales",
       "nombre": "Incidentes y accidentes laborales",
       "icono": "incidencias",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -340,6 +360,7 @@
       "id": "riesgos",
       "nombre": "Riesgos y oportunidades",
       "icono": "no-conformidades",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -357,6 +378,7 @@
       "id": "objetivos",
       "nombre": "Objetivos e indicadores",
       "icono": "graficos",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -374,6 +396,7 @@
       "id": "satisfaccion",
       "nombre": "Satisfacción del cliente",
       "icono": "reclamaciones",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -390,6 +413,7 @@
       "id": "evaluacion-proveedores",
       "nombre": "Evaluación de proveedores",
       "icono": "proveedores",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -407,6 +431,7 @@
       "id": "recepcion-mercancias",
       "nombre": "Recepción de mercancías",
       "icono": "inventario",
+      "grupo": "Operaciones",
       "estados": [
         "ok"
       ],
@@ -424,6 +449,7 @@
       "id": "revision-direccion",
       "nombre": "Revisión por la dirección",
       "icono": "auditorias",
+      "grupo": "Calidad",
       "estados": [
         "ok"
       ],
@@ -441,6 +467,7 @@
       "id": "canal-interno",
       "nombre": "Canal interno de información",
       "icono": "incidencias",
+      "grupo": "Administración y herramientas",
       "estados": [
         "ok"
       ],
@@ -458,6 +485,7 @@
       "id": "turnos",
       "nombre": "Turnos y cuadrante",
       "icono": "fichaje",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -475,6 +503,7 @@
       "id": "festivos",
       "nombre": "Festivos y vacaciones",
       "icono": "ausencias",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -491,6 +520,7 @@
       "id": "correcciones-fichaje",
       "nombre": "Correcciones de fichaje",
       "icono": "fichaje",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -507,6 +537,7 @@
       "id": "fichaje-inspeccion",
       "nombre": "Fichaje para Inspección",
       "icono": "fichaje",
+      "grupo": "Personas",
       "estados": [
         "ok"
       ],
@@ -524,6 +555,7 @@
       "id": "mis-ajustes",
       "nombre": "Mis ajustes",
       "icono": "generico",
+      "grupo": "Administración y herramientas",
       "estados": [
         "ok"
       ],
@@ -541,6 +573,7 @@
       "id": "busqueda-global",
       "nombre": "Búsqueda global",
       "icono": "generico",
+      "grupo": "Administración y herramientas",
       "estados": [
         "ok"
       ],

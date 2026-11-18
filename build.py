@@ -14,6 +14,9 @@ RAIZ = Path(__file__).resolve().parent
 
 ESTADOS = {"ok": "Disponible", "custom": "A medida", "dev": "En desarrollo"}
 
+# Grupos del formulario de contacto (siguen las secciones del menú de la app). Cada módulo lleva "grupo" en modulos.json.
+GRUPOS = ["Personas", "Calidad", "Operaciones", "Administración y herramientas"]
+
 # Iconos disponibles para "icono" en modulos.json. Para un módulo nuevo sin icono propio: "generico".
 ICONOS = {
     'fichaje': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
@@ -56,6 +59,7 @@ def validar(modulos):
         assert mid not in ids, f"id repetido: {mid}"
         ids.add(mid)
         assert m["icono"] in ICONOS, f"{mid}: icono desconocido '{m['icono']}'"
+        assert m.get("grupo") in GRUPOS, f"{mid}: 'grupo' debe ser uno de {GRUPOS}"
         assert m["estados"] and all(e in ESTADOS for e in m["estados"]), f"{mid}: estados no válidos"
         assert m["nombre"].strip() and m["resumen"].strip() and m["descripcion"].strip(), f"{mid}: faltan textos"
         assert m["funciones"], f"{mid}: sin funciones"
@@ -84,7 +88,19 @@ def ficha(m):
 
 def casilla(m):
     n = esc(m["nombre"])
-    return f'                  <label class="check"><input type="checkbox" name="modulos" value="{n}">{n}</label>'
+    return f'                    <label class="check"><input type="checkbox" name="modulos" value="{n}">{n}</label>'
+
+def casillas_por_grupo(modulos):
+    """Casillas del formulario agrupadas como el menú de la app (el orden dentro de cada grupo es el de modulos.json)."""
+    bloques = []
+    for g in GRUPOS:
+        items = [casilla(m) for m in modulos if m["grupo"] == g]
+        if items:
+            bloques.append(
+                f'                <div class="check-group">\n                  <p class="check-group-title">{esc(g)}</p>\n'
+                f'                  <div class="checks">\n' + "\n".join(items) + '\n                  </div>\n                </div>'
+            )
+    return "\n".join(bloques)
 
 def indice(m):
     return f'          <a href="#{m["id"]}">{esc(m["nombre"])}</a>'
@@ -101,7 +117,7 @@ def main():
         print(f"modulos.json correcto ({len(modulos)} módulos)")
         return
     ruta_c, ruta_m = RAIZ / "contacto.html", RAIZ / "modulos.html"
-    c = reemplazar(ruta_c.read_text(encoding="utf8"), "CONTACTO", "\n".join(casilla(m) for m in modulos), "contacto.html")
+    c = reemplazar(ruta_c.read_text(encoding="utf8"), "CONTACTO", casillas_por_grupo(modulos), "contacto.html")
     t = ruta_m.read_text(encoding="utf8")
     t = reemplazar(t, "INDICE", "\n".join(indice(m) for m in modulos), "modulos.html")
     t = reemplazar(t, "FICHAS", "\n".join(ficha(m) for m in modulos), "modulos.html")
