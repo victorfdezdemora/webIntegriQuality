@@ -11,7 +11,7 @@ Los módulos se escriben **solo** en `modulos.json`. Después se ejecuta `python
 
 `python3 build.py --check` valida el JSON sin escribir nada. Si falla, no se sube nada.
 
-Campos de cada módulo: `id`, `nombre`, `icono` (clave de `ICONOS` en `build.py`; `generico` si no hay otro), `grupo` (uno de `GRUPOS` en `build.py`: Personas, Calidad, Operaciones o Administración y herramientas, como las secciones del menú de la app; agrupa las casillas del formulario de contacto), `estados` (`ok` = Disponible, `custom` = A medida, `dev` = En desarrollo), `resumen`, `descripcion` y `funciones` (ficha).
+Campos de cada módulo: `id`, `nombre`, `icono` (clave de `ICONOS` en `build.py`; `generico` si no hay otro), `grupo` (uno de `GRUPOS` en `build.py`: Personas, Calidad, Operaciones o Administración, como las secciones del menú de la app; agrupa las casillas del formulario de contacto), `estados` (`ok` = Disponible, `custom` = A medida, `dev` = En desarrollo), `resumen`, `descripcion` y `funciones` (ficha).
 
 La página de Inicio **no** lista los módulos: solo enlaza a `modulos.html`. No volver a duplicar el listado.
 

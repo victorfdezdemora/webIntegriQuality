@@ -15,7 +15,7 @@ RAIZ = Path(__file__).resolve().parent
 ESTADOS = {"ok": "Disponible", "custom": "A medida", "dev": "En desarrollo"}
 
 # Grupos del formulario de contacto (siguen las secciones del menú de la app). Cada módulo lleva "grupo" en modulos.json.
-GRUPOS = ["Personas", "Calidad", "Operaciones", "Administración y herramientas"]
+GRUPOS = ["Personas", "Calidad", "Operaciones", "Administración"]
 
 # Iconos disponibles para "icono" en modulos.json. Para un módulo nuevo sin icono propio: "generico".
 ICONOS = {

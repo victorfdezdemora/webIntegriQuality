@@ -203,7 +203,7 @@
       "id": "notificaciones",
       "nombre": "Notificaciones",
       "icono": "notificaciones",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
@@ -221,7 +221,7 @@
       "id": "actividad",
       "nombre": "Registro de actividad",
       "icono": "actividad",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
@@ -237,7 +237,7 @@
       "id": "graficos",
       "nombre": "Gráficos y cuadros de mando",
       "icono": "graficos",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "custom"
       ],
@@ -253,7 +253,7 @@
       "id": "facturacion",
       "nombre": "Facturación",
       "icono": "facturacion",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "dev"
       ],
@@ -467,7 +467,7 @@
       "id": "canal-interno",
       "nombre": "Canal interno de información",
       "icono": "incidencias",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
@@ -555,7 +555,7 @@
       "id": "mis-ajustes",
       "nombre": "Mis ajustes",
       "icono": "generico",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
@@ -573,7 +573,7 @@
       "id": "busqueda-global",
       "nombre": "Búsqueda global",
       "icono": "generico",
-      "grupo": "Administración y herramientas",
+      "grupo": "Administración",
       "estados": [
         "ok"
       ],
