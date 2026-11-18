@@ -103,14 +103,15 @@ def casillas_por_grupo(modulos):
     return "\n".join(bloques)
 
 def indice_por_grupo(modulos):
-    """Índice de módulos agrupado como el menú de la app."""
+    """Índice de módulos en grupos desplegables, como el menú de la app."""
     bloques = []
     for g in GRUPOS:
-        enlaces = "\n".join(f'              <a href="#{m["id"]}">{esc(m["nombre"])}</a>' for m in modulos if m["grupo"] == g)
-        if enlaces:
+        grupo = [m for m in modulos if m["grupo"] == g]
+        if grupo:
+            enlaces = "\n".join(f'              <a href="#{m["id"]}">{esc(m["nombre"])}</a>' for m in grupo)
             bloques.append(
-                f'          <div class="anchor-group">\n            <p class="anchor-group-title">{esc(g)}</p>\n'
-                f'            <div class="anchor-nav">\n{enlaces}\n            </div>\n          </div>'
+                f'          <details class="check-group index-group">\n            <summary>{esc(g)} <span class="count">{len(grupo)}</span></summary>\n'
+                f'            <div class="anchor-nav">\n{enlaces}\n            </div>\n          </details>'
             )
     return "\n".join(bloques)
 
