@@ -382,14 +382,4 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xvkaaval";
         });
     });
   }
-
-  // Módulos: al llegar por un enlace (#id) se despliega su detalle.
-  function abrirModulo() {
-    var id = decodeURIComponent(location.hash.slice(1));
-    var el = id ? document.getElementById(id) : null;
-    var det = el && el.querySelector ? el.querySelector("details.module-more") : null;
-    if (det) det.open = true;
-  }
-  window.addEventListener("hashchange", abrirModulo);
-  abrirModulo();
 })();

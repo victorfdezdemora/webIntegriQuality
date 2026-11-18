@@ -77,18 +77,14 @@ def badges(estados, solo_no_ok=False):
 def ficha(m):
     cabecera = (
         f'<div class="module-head"><span class="icon-badge">{ICONOS[m["icono"]]}</span><div>'
-        f'<h3 id="h-{m["id"]}">{esc(m["nombre"])}</h3><div class="module-badges">{badges(m["estados"])}</div></div></div>'
+        f'<h2 id="h-{m["id"]}">{esc(m["nombre"])}</h2><div class="module-badges">{badges(m["estados"])}</div></div></div>'
     )
     lista = "".join(f"<li>{esc(f)}</li>" for f in m["funciones"])
     return (
-        f'          <article class="module reveal" id="{m["id"]}" aria-labelledby="h-{m["id"]}">\n'
-        f'            {cabecera}<p>{esc(m["resumen"])}</p>\n'
-        f'            <details class="module-more"><summary>Qué incluye</summary><p>{esc(m["descripcion"])}</p><ul class="checklist">{lista}</ul></details>\n'
-        f'          </article>'
+        f'        <article class="module reveal" id="{m["id"]}" aria-labelledby="h-{m["id"]}">\n'
+        f'          {cabecera}<p>{esc(m["descripcion"])}</p><ul class="checklist">{lista}</ul>\n'
+        f'        </article>'
     )
-
-def slug_grupo(g):
-    return "grupo-" + re.sub(r"[^a-z]+", "-", g.lower().replace("ó", "o").replace("á", "a")).strip("-")
 
 def casilla(m):
     n = esc(m["nombre"])
@@ -106,29 +102,8 @@ def casillas_por_grupo(modulos):
             )
     return "\n".join(bloques)
 
-def indice_por_grupo(modulos):
-    bloques = []
-    for g in GRUPOS:
-        enlaces = "\n".join(f'              <a href="#{m["id"]}">{esc(m["nombre"])}</a>' for m in modulos if m["grupo"] == g)
-        if enlaces:
-            bloques.append(
-                f'          <div class="anchor-group">\n            <p class="anchor-group-title"><a href="#{slug_grupo(g)}">{esc(g)}</a></p>\n'
-                f'            <div class="anchor-nav">\n{enlaces}\n            </div>\n          </div>'
-            )
-    return "\n".join(bloques)
-
-def fichas_por_grupo(modulos):
-    secciones = []
-    for g in GRUPOS:
-        fichas = "\n".join(ficha(m) for m in modulos if m["grupo"] == g)
-        if fichas:
-            sid = slug_grupo(g)
-            secciones.append(
-                f'        <section class="module-group" id="{sid}" aria-labelledby="t-{sid}">\n'
-                f'          <h2 id="t-{sid}" class="group-title">{esc(g)}</h2>\n'
-                f'          <div class="modules-list">\n{fichas}\n          </div>\n        </section>'
-            )
-    return "\n".join(secciones)
+def indice(m):
+    return f'          <a href="#{m["id"]}">{esc(m["nombre"])}</a>'
 
 def reemplazar(texto, zona, contenido, archivo):
     patron = re.compile(r"(<!-- MODULOS:%s:INICIO -->\n).*?(\n[ ]*<!-- MODULOS:%s:FIN -->)" % (zona, zona), re.S)
@@ -144,8 +119,8 @@ def main():
     ruta_c, ruta_m = RAIZ / "contacto.html", RAIZ / "modulos.html"
     c = reemplazar(ruta_c.read_text(encoding="utf8"), "CONTACTO", casillas_por_grupo(modulos), "contacto.html")
     t = ruta_m.read_text(encoding="utf8")
-    t = reemplazar(t, "INDICE", indice_por_grupo(modulos), "modulos.html")
-    t = reemplazar(t, "FICHAS", fichas_por_grupo(modulos), "modulos.html")
+    t = reemplazar(t, "INDICE", "\n".join(indice(m) for m in modulos), "modulos.html")
+    t = reemplazar(t, "FICHAS", "\n".join(ficha(m) for m in modulos), "modulos.html")
     ruta_c.write_text(c, encoding="utf8")
     ruta_m.write_text(t, encoding="utf8")
     print(f"Generadas {len(modulos)} fichas y casillas del formulario")
