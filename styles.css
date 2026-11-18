@@ -758,7 +758,8 @@ a.completar { text-decoration: underline; }
 }
 .anchor-nav a:hover { background: var(--accent-soft); color: var(--link); }
 
-.anchor-groups { max-width: 820px; }
+.anchor-groups { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start; }
+.anchor-groups .index-group { margin-top: 0; }
 .index-group .anchor-nav { padding: 0 14px 14px; }
 .index-group .count { font-weight: 500; font-size: 0.85rem; color: var(--text-2); }
 .modules-list { display: grid; gap: 20px; }
