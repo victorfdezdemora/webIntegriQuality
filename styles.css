@@ -910,9 +910,18 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; }
 }
 .check input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--accent); flex-shrink: 0; }
 .check.plain { background: none; padding: 0; }
-.check-group { margin-top: 18px; }
-.check-group:first-of-type { margin-top: 4px; }
-.check-group-title { margin: 0 0 8px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); }
+.check-help { margin: 0 0 10px; font-size: 0.9rem; }
+.check-group { margin-top: 8px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
+.check-group summary {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px;
+  font-weight: 600; font-size: 0.95rem; cursor: pointer; list-style: none;
+}
+.check-group summary::-webkit-details-marker { display: none; }
+.check-group summary::after { content: "+"; margin-left: auto; font-size: 1.2rem; line-height: 1; color: var(--text-2); }
+.check-group[open] summary::after { content: "\2212"; }
+.check-group:has(input:checked) summary::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+.check-group .checks { padding: 0 12px 12px; }
+.check-extra { margin-top: 8px; }
 
 .hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 

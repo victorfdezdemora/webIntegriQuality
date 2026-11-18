@@ -91,14 +91,14 @@ def casilla(m):
     return f'                    <label class="check"><input type="checkbox" name="modulos" value="{n}">{n}</label>'
 
 def casillas_por_grupo(modulos):
-    """Casillas del formulario agrupadas como el menú de la app (el orden dentro de cada grupo es el de modulos.json)."""
+    """Casillas del formulario en grupos desplegables como el menú de la app (el orden dentro de cada grupo es el de modulos.json)."""
     bloques = []
     for g in GRUPOS:
         items = [casilla(m) for m in modulos if m["grupo"] == g]
         if items:
             bloques.append(
-                f'                <div class="check-group">\n                  <p class="check-group-title">{esc(g)}</p>\n'
-                f'                  <div class="checks">\n' + "\n".join(items) + '\n                  </div>\n                </div>'
+                f'                <details class="check-group">\n                  <summary>{esc(g)}</summary>\n'
+                f'                  <div class="checks">\n' + "\n".join(items) + '\n                  </div>\n                </details>'
             )
     return "\n".join(bloques)
 
