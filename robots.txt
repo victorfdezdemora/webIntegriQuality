@@ -1,5 +1,4 @@
-# CAMBIA la URL base de la línea Sitemap por la URL real del sitio.
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-USUARIO.github.io/TU-REPOSITORIO/sitemap.xml
+Sitemap: https://victorfdezdemora.github.io/webIntegriQuality/sitemap.xml
