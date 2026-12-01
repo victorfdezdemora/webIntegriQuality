@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Las páginas legales no se incluyen porque llevan "noindex" mientras sean borradores. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/</loc></url>
   <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/modulos.html</loc></url>
@@ -7,4 +6,9 @@
   <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/como-funciona.html</loc></url>
   <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/demo.html</loc></url>
   <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/contacto.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/aviso-legal.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/privacidad.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/condiciones.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/cookies.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/encargado-tratamiento.html</loc></url>
 </urlset>
