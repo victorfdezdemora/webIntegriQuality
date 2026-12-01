@@ -160,6 +160,7 @@
         "El stock se calcula solo a partir de los movimientos",
         "Estado de cada artículo: sin stock, bajo el mínimo o correcto",
         "Aviso en la campana cuando un artículo baja del mínimo",
+        "Importación de artículos desde un archivo CSV, con su stock inicial",
         "Exportación a Excel de artículos y movimientos"
       ]
     },
@@ -583,6 +584,45 @@
         "Búsqueda en casi todos los módulos a la vez",
         "Solo muestra lo que tu rol puede ver",
         "Abre el registro directamente al elegirlo"
+      ]
+    },
+    {
+      "id": "citas-reservas",
+      "nombre": "Citas y reservas",
+      "icono": "generico",
+      "grupo": "Operaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Agenda por profesional, mesa, sala o elevador, sin dobles reservas.",
+      "descripcion": "Organiza las citas de tu negocio por recurso y evita que dos clientes ocupen el mismo hueco. Sirve igual para una peluquería, un taller o un restaurante.",
+      "funciones": [
+        "Recursos propios: profesionales, mesas, salas, elevadores...",
+        "Citas con cliente, teléfono, motivo y notas",
+        "Aviso si una cita se solapa con otra del mismo recurso",
+        "Estados: pendiente, confirmada, realizada, no asistió o cancelada",
+        "Aviso en la campana de tus citas de las próximas 24 horas",
+        "Consulta de la agenda también desde el móvil"
+      ]
+    },
+    {
+      "id": "gastos",
+      "nombre": "Gastos y tickets",
+      "icono": "generico",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Anota gastos con la foto del ticket y apruébalos sin perseguir papeles.",
+      "descripcion": "Cada persona anota sus gastos con su ticket y quien gestiona los aprueba o los rechaza. Al final de mes, todo listo en Excel.",
+      "funciones": [
+        "Gasto con fecha, concepto, categoría, proveedor e importe",
+        "Ticket adjunto a cada gasto",
+        "Aprobación o rechazo, con el motivo cuando se rechaza",
+        "Cada persona ve solo sus gastos; quien gestiona los ve todos",
+        "Categorías configurables por la empresa",
+        "Aviso en la campana al solicitar y al resolver un gasto",
+        "Exportación a Excel del mes"
       ]
     }
   ]
