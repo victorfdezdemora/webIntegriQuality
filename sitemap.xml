@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- CAMBIA "https://TU-USUARIO.github.io/TU-REPOSITORIO/" por la URL base real del sitio en todas las líneas <loc>. -->
-<!-- Las páginas legales no se incluyen porque llevan "noindex" mientras sean borradores. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/</loc></url>
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/modulos.html</loc></url>
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/personalizacion.html</loc></url>
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/como-funciona.html</loc></url>
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/demo.html</loc></url>
-  <url><loc>https://TU-USUARIO.github.io/TU-REPOSITORIO/contacto.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/modulos.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/personalizacion.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/como-funciona.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/demo.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/contacto.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/aviso-legal.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/privacidad.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/condiciones.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/cookies.html</loc></url>
+  <url><loc>https://victorfdezdemora.github.io/webIntegriQuality/encargado-tratamiento.html</loc></url>
 </urlset>
