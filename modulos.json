@@ -32,7 +32,7 @@
       "descripcion": "Todo el ciclo de una ausencia en un mismo sitio: el empleado la solicita, la administración decide y el calendario se actualiza para que nadie se lleve sorpresas.",
       "funciones": [
         "Solicitud de vacaciones y otros tipos de ausencia",
-        "Justificantes adjuntos a cada solicitud",
+        "Justificantes adjuntos a cada solicitud, también con una foto desde el móvil",
         "Aprobación o rechazo por parte de la administración",
         "El empleado consulta el resultado de su solicitud",
         "Calendario de ausencias del equipo",
@@ -70,7 +70,8 @@
       "funciones": [
         "Registro de cada reclamación",
         "Seguimiento hasta su resolución",
-        "Histórico de reclamaciones consultable"
+        "Histórico de reclamaciones consultable",
+        "Importación desde CSV y exportación a Excel"
       ]
     },
     {
@@ -81,12 +82,13 @@
       "estados": [
         "ok"
       ],
-      "resumen": "La información de tus proveedores en un solo sitio.",
-      "descripcion": "Centraliza los datos de tus proveedores para que el equipo autorizado los tenga siempre a mano.",
+      "resumen": "La información de tus proveedores y clientes en un solo sitio.",
+      "descripcion": "Centraliza los datos de proveedores y clientes para que el equipo autorizado los tenga siempre a mano. Para dar uno de alta basta con el nombre.",
       "funciones": [
-        "Listado centralizado de proveedores",
-        "Ficha con la información de cada proveedor",
-        "Consulta rápida desde la aplicación"
+        "Listado de proveedores y clientes",
+        "Ficha con contacto, teléfono, correo y dirección",
+        "Solo el nombre es obligatorio",
+        "Importación desde CSV y exportación a Excel"
       ]
     },
     {
@@ -122,7 +124,8 @@
       "funciones": [
         "Listado de maquinaria y equipos",
         "Ficha con la información de cada equipo",
-        "Consulta rápida desde la aplicación"
+        "Consulta rápida desde la aplicación",
+        "Importación desde CSV y exportación a Excel"
       ]
     },
     {
@@ -197,25 +200,9 @@
         "Roles propios: tú decides cómo se llaman y qué puede hacer cada uno",
         "Permisos de ver, crear o modificar para cada módulo",
         "Doble verificación al entrar con el móvil, activable por usuario",
+        "Cada persona elige su propia contraseña la primera vez que entra",
+        "Baja de empleados: se corta su acceso y se conserva su historial",
         "Cada usuario ve solo lo que le corresponde según su rol"
-      ]
-    },
-    {
-      "id": "notificaciones",
-      "nombre": "Notificaciones",
-      "icono": "notificaciones",
-      "grupo": "Administración",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Avisos dentro de la aplicación para que nada se quede pendiente.",
-      "descripcion": "Los avisos importantes llegan a quien los necesita, dentro de la aplicación, y cada persona puede silenciar los tipos que no le interesan.",
-      "funciones": [
-        "Campana de avisos dentro de la aplicación",
-        "Avisos silenciables por tipo desde Mis ajustes",
-        "Aprobación o rechazo de ausencias",
-        "Recordatorio de fichaje olvidado",
-        "Aviso de caducidades"
       ]
     },
     {
@@ -553,40 +540,6 @@
       ]
     },
     {
-      "id": "mis-ajustes",
-      "nombre": "Mis ajustes",
-      "icono": "generico",
-      "grupo": "Administración",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Cada persona adapta la aplicación a su gusto.",
-      "descripcion": "Preferencias personales que no afectan al resto del equipo.",
-      "funciones": [
-        "Tema claro u oscuro y tamaño de letra",
-        "Densidad y filas por página",
-        "Página de inicio y formato de hora",
-        "Elegir qué avisos recibir",
-        "Cambio de contraseña"
-      ]
-    },
-    {
-      "id": "busqueda-global",
-      "nombre": "Búsqueda global",
-      "icono": "generico",
-      "grupo": "Administración",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Encuentra cualquier registro desde la barra superior.",
-      "descripcion": "Escribe lo que buscas y llega directo al registro, sin recorrer los menús.",
-      "funciones": [
-        "Búsqueda en casi todos los módulos a la vez",
-        "Solo muestra lo que tu rol puede ver",
-        "Abre el registro directamente al elegirlo"
-      ]
-    },
-    {
       "id": "citas-reservas",
       "nombre": "Citas y reservas",
       "icono": "generico",
@@ -617,12 +570,86 @@
       "descripcion": "Cada persona anota sus gastos con su ticket y quien gestiona los aprueba o los rechaza. Al final de mes, todo listo en Excel.",
       "funciones": [
         "Gasto con fecha, concepto, categoría, proveedor e importe",
-        "Ticket adjunto a cada gasto",
+        "Ticket adjunto a cada gasto, también con una foto hecha desde el móvil",
         "Aprobación o rechazo, con el motivo cuando se rechaza",
         "Cada persona ve solo sus gastos; quien gestiona los ve todos",
         "Categorías configurables por la empresa",
         "Aviso en la campana al solicitar y al resolver un gasto",
         "Exportación a Excel del mes"
+      ]
+    },
+    {
+      "id": "avisos-internos",
+      "nombre": "Avisos internos",
+      "icono": "notificaciones",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Comunica algo al equipo y comprueba quién lo ha leído.",
+      "descripcion": "Publica anuncios para toda la plantilla o para determinados roles, sin depender de carteles ni grupos de mensajería.",
+      "funciones": [
+        "Avisos para todo el equipo o para los roles que elijas",
+        "Cada persona confirma que lo ha leído",
+        "Quien publica ve quién lo ha leído y quién falta",
+        "Un aviso publicado no se edita: se sustituye por uno nuevo",
+        "Disponible también en el móvil"
+      ]
+    },
+    {
+      "id": "mis-documentos",
+      "nombre": "Mis documentos",
+      "icono": "documental",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Nóminas, contratos y otros documentos de cada persona, con confirmación de recibido.",
+      "descripcion": "Entrega a cada empleado sus documentos dentro de la aplicación y ten constancia de cuándo los ha abierto y confirmado.",
+      "funciones": [
+        "Cada persona ve solo sus propios documentos",
+        "Nóminas, contratos y otros documentos con archivos adjuntos",
+        "El empleado confirma «Recibido» (no equivale a una firma electrónica)",
+        "Fechas de publicación, primera apertura y confirmación",
+        "Quien los gestiona prepara el borrador, lo publica y puede retirarlo con motivo",
+        "Disponible también en el móvil"
+      ]
+    },
+    {
+      "id": "vencimientos",
+      "nombre": "Vencimientos",
+      "icono": "ausencias",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Seguros, contratos, licencias y revisiones con aviso antes de que venzan.",
+      "descripcion": "Anota los plazos que no se te pueden pasar, como el seguro del local, el alquiler, la ITV o los extintores, y renuévalos cuando toque.",
+      "funciones": [
+        "Categorías configurables, entidad, responsable y archivos adjuntos",
+        "Días de preaviso para saber la fecha límite de cada plazo",
+        "Estados: al día, próximo, en preaviso o vencido",
+        "Renovación que conserva el historial",
+        "Avisos en la campana y resumen en la pantalla de inicio",
+        "Exportación a Excel"
+      ]
+    },
+    {
+      "id": "descargar-datos",
+      "nombre": "Descargar mis datos",
+      "icono": "generico",
+      "grupo": "Administración",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Llévate los datos de tu empresa en un solo archivo.",
+      "descripcion": "Quien tenga ese permiso descarga la información de la aplicación en hojas de Excel, cuando la necesite.",
+      "funciones": [
+        "Un archivo comprimido con una hoja de Excel por área",
+        "Incluye la lista de archivos adjuntos, no los propios archivos",
+        "Algunos datos reservados quedan fuera de la descarga",
+        "Permiso específico para poder descargar",
+        "Cada descarga queda registrada"
       ]
     }
   ]
