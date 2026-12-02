@@ -119,12 +119,14 @@
       "estados": [
         "ok"
       ],
-      "resumen": "Las máquinas y equipos de la empresa, con su información asociada.",
-      "descripcion": "Ten localizada la maquinaria de la empresa y la información relevante de cada equipo.",
+      "resumen": "Las máquinas y equipos de la empresa, con su información y el control de sus calibraciones.",
+      "descripcion": "Ten localizada la maquinaria de la empresa y la información relevante de cada equipo. Útil también para balanzas, termómetros o básculas: sabrás cuáles tienen la calibración al día.",
       "funciones": [
         "Listado de maquinaria y equipos",
         "Ficha con la información de cada equipo",
-        "Consulta rápida desde la aplicación",
+        "Historial de calibraciones por equipo, con resultado apto o no apto y justificante adjunto",
+        "Estado de cada equipo: vigente, próxima a vencer, vencida o no apta",
+        "Avisos en la campana antes del vencimiento",
         "Importación desde CSV y exportación a Excel"
       ]
     },
@@ -270,23 +272,6 @@
         "Responsable y plazo para cada acción",
         "Avisos de plazos próximos o vencidos",
         "Archivos adjuntos y exportación a Excel"
-      ]
-    },
-    {
-      "id": "calibraciones",
-      "nombre": "Calibraciones",
-      "icono": "maquinaria",
-      "grupo": "Operaciones",
-      "estados": [
-        "ok"
-      ],
-      "resumen": "Controla cuándo toca revisar o calibrar cada equipo.",
-      "descripcion": "Útil para balanzas, termómetros, básculas o cualquier equipo de medida: sabrás cuáles están al día y cuáles no.",
-      "funciones": [
-        "Historial de calibraciones por equipo",
-        "Resultado apto o no apto, con justificante adjunto",
-        "Estado: vigente, próxima a vencer, vencida o no apta",
-        "Avisos en la campana antes del vencimiento"
       ]
     },
     {
