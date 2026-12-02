@@ -131,14 +131,6 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xvkaaval";
     }
   });
 
-  if (!DEMO_CONFIGURED) {
-    document
-      .querySelectorAll("[data-demo-unconfigured]")
-      .forEach(function (el) {
-        el.hidden = false;
-      });
-  }
-
   /* ---------- Formulario de contacto ---------- */
   const form = document.getElementById("contact-form");
   if (form) {
