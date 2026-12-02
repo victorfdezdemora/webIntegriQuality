@@ -787,10 +787,14 @@ a.completar { text-decoration: underline; }
 @media (min-width: 768px) { .demo-top { padding-block: 44px 56px; } }
 .demo-layout { display: grid; gap: 36px; align-items: start; }
 .demo-top .notice { margin-top: 20px; }
-@media (min-width: 960px) { .demo-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 56px; } }
-.demo-copy { min-width: 0; }
+@media (min-width: 960px) { .demo-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; align-items: start; } }
+.demo-copy, .demo-side { min-width: 0; }
+.demo-side .demo-creds { margin-top: 0; }
+.demo-side .demo-creds h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .demo-shot { min-width: 0; }
-@media (min-width: 960px) { .demo-shot { margin-right: calc(var(--gutter) * -1); margin-top: 12px; } }
+.demo-shot-link { display: block; cursor: zoom-in; }
+.demo-shot-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: var(--radius-sm); }
+.demo-shot { grid-column: 1 / -1; max-width: 1080px; width: 100%; margin-inline: auto; }
 .demo-top .cred-grid { grid-template-columns: 1fr; }
 .demo-top .cred { border-radius: var(--radius); border-top: 3px solid var(--accent); box-shadow: var(--shadow); padding: 18px 20px; }
 .demo-top .cred dl { margin-top: 14px; gap: 10px; }
