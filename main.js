@@ -8,10 +8,10 @@
 
 // URL de la aplicación desplegada en producción que se usará como demo.
 // ⚠️ CAMBIA ESTO por la URL real de tu app (por ejemplo "https://demo.tudominio.es").
-// Solo se usa en demo.html: en el botón "Abrir la demo en pantalla completa"
-// (atributo data-demo-fullscreen) y en el src del iframe. El resto de botones
+// Solo se usa en demo.html: en el botón "Abrir la demo"
+// (atributo data-demo-fullscreen); la app no se puede incrustar en un iframe. El resto de botones
 // "Probar la demo" del sitio enlazan a demo.html para que se vean antes los usuarios de prueba.
-const DEMO_URL = "https://google.com";
+const DEMO_URL = "https://appintegri.vercel.app";
 
 // Endpoint de Formspree para el formulario de contacto.
 // ⚠️ CAMBIA "TU_ID_AQUI" por el identificador de tu formulario en https://formspree.io
@@ -116,7 +116,7 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xvkaaval";
   }
 
   /* ---------- Botones de pantalla completa (solo demo.html) ---------- */
-  // Tienen href="#demo-app" como reserva; si DEMO_URL está configurada,
+  // Tienen href="#credenciales" como reserva; si DEMO_URL está configurada,
   // apuntan a la app y se abren en una pestaña nueva.
   document.querySelectorAll("[data-demo-fullscreen]").forEach(function (a) {
     if (!DEMO_CONFIGURED) return;
@@ -131,61 +131,12 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xvkaaval";
     }
   });
 
-  document.querySelectorAll("[data-demo-url-text]").forEach(function (el) {
-    el.textContent = DEMO_CONFIGURED
-      ? DEMO_URL.replace(/^https?:\/\//, "").replace(/\/$/, "")
-      : "demo de IntegriQuality";
-  });
-
   if (!DEMO_CONFIGURED) {
     document
       .querySelectorAll("[data-demo-unconfigured]")
       .forEach(function (el) {
         el.hidden = false;
       });
-  }
-
-  /* ---------- iframe de la demo (demo.html) ---------- */
-  const frame = document.getElementById("demo-frame");
-  if (frame) {
-    const loading = document.getElementById("demo-loading");
-    const fallback = document.getElementById("demo-fallback");
-    const desktopDemo = window.matchMedia("(min-width: 900px)");
-    let started = false;
-
-    const showFallback = function () {
-      if (loading) loading.hidden = true;
-      if (fallback) fallback.hidden = false;
-    };
-
-    const startFrame = function () {
-      if (started || !desktopDemo.matches) return;
-      started = true;
-      if (!DEMO_CONFIGURED) {
-        showFallback();
-        return;
-      }
-      let loaded = false;
-      // Si en 25 s no se ha cargado nada, mostramos el mensaje de reserva.
-      const timer = window.setTimeout(function () {
-        if (!loaded) showFallback();
-      }, 25000);
-      frame.addEventListener("load", function () {
-        loaded = true;
-        window.clearTimeout(timer);
-        if (loading) loading.hidden = true;
-      });
-      frame.addEventListener("error", function () {
-        window.clearTimeout(timer);
-        showFallback();
-      });
-      frame.src = DEMO_URL;
-    };
-
-    // En móvil no se carga el iframe (la sección está oculta por CSS).
-    startFrame();
-    if (desktopDemo.addEventListener)
-      desktopDemo.addEventListener("change", startFrame);
   }
 
   /* ---------- Formulario de contacto ---------- */
