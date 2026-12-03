@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://victorfdezdemora.github.io/webIntegriQuality/sitemap.xml
+Sitemap: https://integriquality.com/sitemap.xml
