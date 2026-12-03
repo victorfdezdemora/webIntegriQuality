@@ -11,7 +11,7 @@
 // Solo se usa en demo.html: en el botón "Abrir la demo"
 // (atributo data-demo-fullscreen); la app no se puede incrustar en un iframe. El resto de botones
 // "Probar la demo" del sitio enlazan a demo.html para que se vean antes los usuarios de prueba.
-const DEMO_URL = "https://appintegri.vercel.app";
+const DEMO_URL = "https://demo.integriquality.com/";
 
 // Endpoint de Formspree para el formulario de contacto.
 // ⚠️ CAMBIA "TU_ID_AQUI" por el identificador de tu formulario en https://formspree.io
