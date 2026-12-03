@@ -1,6 +1,6 @@
 # Web comercial de IntegriQuality
 
-Sitio estático (HTML + `styles.css` + `main.js`) publicado con GitHub Pages desde `main`. La web es solo informativa: su fin es que posibles clientes soliciten información.
+Sitio estático (HTML + `styles.css` + `main.js`) publicado con GitHub Pages desde `main`. Se sirve en el dominio propio https://integriquality.com/ (archivo `CNAME`): todas las URL absolutas (`canonical`, `og:url`, `og:image`, `sitemap.xml` y `robots.txt`) usan ese dominio, nunca el de github.io. La web es solo informativa: su fin es que posibles clientes soliciten información.
 
 ## Qué se genera y qué se escribe a mano
 
@@ -52,7 +52,8 @@ El agente diario no solo actualiza los módulos: revisa también que los textos 
 
 ## Qué no se toca
 
-- Páginas legales (`aviso-legal`, `privacidad`, `condiciones`, `cookies`, `encargado-tratamiento`) y `404.html`: son borradores con `noindex`.
+- Páginas legales (`aviso-legal`, `privacidad`, `condiciones`, `cookies`, `encargado-tratamiento`): son contenido revisado y publicado (indexable); el agente no las modifica nunca.
+- `404.html`: lleva `noindex` y tampoco se toca.
 - `styles.css`, `main.js`, `demo.html` y la estructura del formulario de `contacto.html` (solo se regeneran sus casillas).
 - Los enlaces del menú y del pie.
 
