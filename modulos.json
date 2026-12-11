@@ -199,12 +199,12 @@
       "descripcion": "Decide quién puede ver y quién puede modificar cada parte de la aplicación. Tú creas los roles que necesite tu negocio y cada persona accede con su usuario.",
       "funciones": [
         "Alta y gestión de usuarios, con foto de perfil",
-        "Roles propios: tú decides cómo se llaman y qué puede hacer cada uno",
-        "Permisos de ver, crear o modificar para cada módulo",
+        "Roles propios con permisos de ver, crear o modificar para cada módulo",
         "Doble verificación al entrar con el móvil, activable por usuario",
         "Cada persona elige su propia contraseña la primera vez que entra",
         "Baja de empleados: se corta su acceso y se conserva su historial",
-        "Cada usuario ve solo lo que le corresponde según su rol"
+        "Ficha de cada empleado con puesto, departamento, teléfono de trabajo y contacto de emergencia",
+        "Directorio de la plantilla para todos, también desde el móvil, con llamada en un toque"
       ]
     },
     {
@@ -373,12 +373,14 @@
       "estados": [
         "ok"
       ],
-      "resumen": "Valoraciones de tus clientes con nota media y evolución.",
-      "descripcion": "Mide cómo te ven tus clientes y reacciona rápido cuando alguien queda descontento.",
+      "resumen": "Valoraciones de tus clientes con nota media y evolución, también por encuesta con código QR.",
+      "descripcion": "Mide cómo te ven tus clientes y reacciona rápido cuando alguien queda descontento. Pon un QR en el mostrador o en el ticket y recoge opiniones sin esfuerzo.",
       "funciones": [
         "Valoraciones de 0 a 10 por cliente",
+        "Encuestas con código QR que el cliente responde desde su móvil, sin registrarse",
+        "Respuestas anónimas o con nombre, según elijas en cada encuesta",
         "Nota media, NPS y evolución en el tiempo",
-        "Aviso a la administración cuando llega una valoración baja",
+        "Aviso cuando llega una valoración baja",
         "Selector de clientes con escritura libre"
       ]
     },
@@ -467,6 +469,7 @@
       "funciones": [
         "Plantillas de turno con hora de inicio y fin, también nocturnos",
         "Asignación de un turno por empleado y día",
+        "Copia de la semana anterior en un clic, sin pisar turnos ya puestos",
         "Avisos de descanso insuficiente",
         "Avisos de turno en festivo o en día con ausencia aprobada",
         "Cada empleado ve su propio cuadrante"
@@ -635,6 +638,65 @@
         "Algunos datos reservados quedan fuera de la descarga",
         "Permiso específico para poder descargar",
         "Cada descarga queda registrada"
+      ]
+    },
+    {
+      "id": "incidencias-peticiones",
+      "nombre": "Incidencias y peticiones",
+      "icono": "incidencias",
+      "grupo": "Operaciones",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Avisa de lo que se rompe o falta y sigue cada aviso hasta resolverlo.",
+      "descripcion": "Una puerta que no cierra, una bombilla fundida o material que falta: cualquiera lo avisa en segundos, también desde el móvil, y quien gestiona lo asigna y lo cierra. Sirve igual en un bar, un taller o una oficina.",
+      "funciones": [
+        "Aviso con título, categoría, lugar y prioridad",
+        "Fotos adjuntas, hechas desde el móvil",
+        "Asignación a un responsable que se hace cargo",
+        "Cierre con la solución anotada",
+        "Cada persona ve sus avisos; quien gestiona los ve todos",
+        "Categorías configurables por la empresa",
+        "Aviso en la campana al crear, asignar o cambiar de estado, y exportación a Excel"
+      ]
+    },
+    {
+      "id": "bolsa-horas",
+      "nombre": "Bolsa de horas",
+      "icono": "fichaje",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Controla las horas extra de cada persona y cómo se compensan.",
+      "descripcion": "La aplicación propone los días en los que alguien ha trabajado más de lo previsto según su fichaje, y el responsable decide qué horas entran en la bolsa y si se devuelven en descanso o se pagan.",
+      "funciones": [
+        "Propuesta de horas extra a partir del fichaje",
+        "Validación por el responsable, día a día",
+        "Compensación en descanso o en pago, sin dejar el saldo en negativo",
+        "Plazo para compensar las horas, con aviso antes de que venzan",
+        "Cada persona consulta su saldo, también desde el móvil",
+        "Historial de movimientos que no se borra: los errores se anulan con motivo",
+        "Exportación a Excel"
+      ]
+    },
+    {
+      "id": "fichaje-tablet",
+      "nombre": "Fichaje en tablet",
+      "icono": "fichaje",
+      "grupo": "Personas",
+      "estados": [
+        "ok"
+      ],
+      "resumen": "Una tablet en la entrada para que el equipo fiche con su PIN.",
+      "descripcion": "Ideal cuando no todos tienen móvil de empresa: se deja una tablet en la entrada y cada persona ficha tocando su nombre y escribiendo su PIN.",
+      "funciones": [
+        "Autorización de cada tablet con un código de un solo uso",
+        "Cada persona elige su PIN personal de 6 cifras",
+        "Fichaje tocando tu nombre y escribiendo el PIN",
+        "Bloqueo temporal tras varios intentos fallidos",
+        "Tablets revocables en cualquier momento",
+        "Los fichajes van al mismo registro de jornada"
       ]
     }
   ]
