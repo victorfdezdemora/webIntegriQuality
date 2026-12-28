@@ -15,7 +15,7 @@
         "Cálculo automático de las horas trabajadas",
         "Jornada diaria configurable para cada empleado",
         "Resumen de horas por persona y periodo",
-        "Incidencias de fichaje con corrección por parte de la administración",
+        "Incidencias de fichaje; los fichajes propios se corrigen pidiéndolo a otra persona",
         "Exportación del registro de jornada a Excel y PDF",
         "Accesible desde el móvil para fichar desde cualquier lugar"
       ]
